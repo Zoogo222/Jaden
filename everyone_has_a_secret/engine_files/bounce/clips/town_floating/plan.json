@@ -1,0 +1,1800 @@
+{
+ "cast": {
+  "kai": "kai",
+  "hana": "hana",
+  "vex": "vex",
+  "ben": "ben",
+  "zoe": "zoe",
+  "lily": "lily",
+  "theo": "theo",
+  "milo": "milo",
+  "dex": "dex",
+  "jax": "jax",
+  "mayor": "mayor",
+  "lunchlady": "lunchlady",
+  "june": "june"
+ },
+ "beats": [
+  {
+   "text": "In this town, telling a secret makes you float, and everyone just told theirs.",
+   "set": "school_front",
+   "place": {
+    "lily": [
+     -6,
+     -1,
+     10
+    ],
+    "kai": [
+     -12,
+     0.5,
+     -90
+    ],
+    "zoe": [
+     5,
+     -1.5,
+     -10
+    ],
+    "ben": [
+     9,
+     -0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "fly",
+     "at": 0,
+     "h": 6,
+     "dur": 0.6
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "face": "joy",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      1
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w6",
+     "yaw": 0
+    },
+    {
+     "who": "zoe",
+     "do": "fly",
+     "at": "w6",
+     "h": 5
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": "w11",
+     "h": 4
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w11",
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TRUTH = FLOAT",
+     "show": "w6",
+     "color": "#7dd3fc",
+     "over": "lily"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "After my night light speech, the whole school confessed.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     0,
+     1.5,
+     0
+    ],
+    "zoe": [
+     -9,
+     -4,
+     0
+    ],
+    "ben": [
+     9,
+     -4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "point",
+     "face": "talk"
+    },
+    {
+     "who": "zoe",
+     "do": "fly",
+     "at": "w4",
+     "h": 4
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": "w5",
+     "h": 6
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.4,
+      0.4,
+      0
+     ],
+     "yaw": 180
+    }
+   ],
+   "signs": [
+    {
+     "text": "NIGHT LIGHT SPEECH",
+     "show": "w0",
+     "color": "#facc15",
+     "over": "kai"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "zoe",
+     "size": "medium",
+     "height": "ground",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Ben said he cheats at tag.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "I CHEAT AT TAG",
+     "show": "w2",
+     "color": "#f97316",
+     "over": "ben"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Up he went.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": 0,
+     "h": 8,
+     "dur": 0.7
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "The lunch lady admitted the meatloaf comes from a can.",
+   "set": "cafeteria",
+   "place": {
+    "lunchlady": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunchlady",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "at": "w3",
+     "face": "blushing"
+    }
+   ],
+   "signs": [
+    {
+     "text": "IT'S FROM A CAN",
+     "show": "w5",
+     "color": "#f97316",
+     "over": "lunchlady"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunchlady",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Gone.",
+   "set": "cafeteria",
+   "place": {
+    "lunchlady": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunchlady",
+     "do": "fly",
+     "at": 0,
+     "h": 14,
+     "dur": 0.35
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunchlady",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "By noon, the whole town was bumping into the clouds.",
+   "set": "baseplate",
+   "place": {
+    "milo": [
+     -5,
+     0,
+     10
+    ],
+    "dex": [
+     0,
+     -2,
+     0
+    ],
+    "zoe": [
+     5,
+     0,
+     -10
+    ],
+    "jax": [
+     2.5,
+     2,
+     -5
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dex",
+     "do": "hop",
+     "at": "w7"
+    }
+   ],
+   "flying": {
+    "milo": 11,
+    "dex": 13,
+    "zoe": 10,
+    "jax": 8
+   },
+   "props": [
+    {
+     "prop": "cloud",
+     "name": "clouds",
+     "pos": [
+      -6,
+      -4,
+      16
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "cloud",
+     "name": "cloud2",
+     "pos": [
+      7,
+      -6,
+      18
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Here's what nobody told us.",
+   "set": "park",
+   "place": {
+    "kai": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": "w2",
+     "turn": -20
+    }
+   ],
+   "flying": {
+    "kai": 3
+   },
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "If you're too light, you never come back down.",
+   "set": "park",
+   "place": {
+    "theo": [
+     2,
+     0,
+     -10
+    ],
+    "kai": [
+     -4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "fly",
+     "at": "w3",
+     "h": 12,
+     "dur": 2.0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w3",
+     "face": "sob"
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      2,
+      0
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "flying": {
+    "theo": 3,
+    "kai": 3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "theo",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Mom was floating past the chimney.",
+   "set": "driveway",
+   "place": {
+    "june": [
+     -6,
+     2,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "june",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      5,
+      2
+     ]
+    },
+    {
+     "who": "june",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "june",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true
+    }
+   ],
+   "flying": {
+    "june": 8
+   },
+   "props": [
+    {
+     "prop": "chimney",
+     "name": "chimney",
+     "pos": [
+      0,
+      -3,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "june",
+      "prop:chimney"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Vex was stuck in a tree.",
+   "set": "park",
+   "place": {
+    "vex": [
+     5.5,
+     -0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "vex",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "angry"
+    }
+   ],
+   "flying": {
+    "vex": 6
+   },
+   "props": [
+    {
+     "prop": "tree",
+     "name": "tree",
+     "pos": [
+      0,
+      -3,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "vex",
+      "prop:tree"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "I was hugging a mailbox with both arms.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     1.6,
+     1.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "flying": {
+    "kai": 1.2
+   },
+   "props": [
+    {
+     "prop": "mailbox",
+     "name": "mailbox",
+     "pos": [
+      0,
+      1.5,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "prop:mailbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "hugging": "he hugs the mailbox (an object), arms wrapped forward around it"
+   }
+  },
+  {
+   "text": "Only one person was still standing on the ground.",
+   "set": "school_front",
+   "place": {
+    "hana": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     -7,
+     -1.5,
+     10
+    ],
+    "ben": [
+     7,
+     -2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "hana",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "hana",
+     "do": "look",
+     "at": "w4",
+     "turn": 15
+    }
+   ],
+   "flying": {
+    "zoe": 6,
+    "ben": 8
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "hana",
+      "zoe",
+      "ben"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Hana.",
+   "set": "school_front",
+   "place": {
+    "hana": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hana",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "hana",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "She still had a secret.",
+   "set": "school_front",
+   "place": {
+    "hana": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hana",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SECRET",
+     "show": "w3",
+     "color": "#facc15",
+     "over": "hana"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "A big one.",
+   "set": "school_front",
+   "place": {
+    "hana": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hana",
+     "do": "sink",
+     "at": "w1",
+     "to": 0.7,
+     "slam": true
+    },
+    {
+     "who": "hana",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BIG SECRET",
+     "show": "w1",
+     "color": "#ef4444",
+     "size": 1.3,
+     "over": "hana"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "The mayor floated over in his top hat and shouted, \"Hana! Tell me your secret, and I'll make you queen!\"",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     -11,
+     -1,
+     -90
+    ],
+    "hana": [
+     4,
+     0.5,
+     30,
+     0.7
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -3,
+      -1
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "turn",
+     "at": "w8",
+     "yaw": -40
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": "w10",
+     "xy": [
+      4,
+      0.5
+     ],
+     "face": "grin"
+    },
+    {
+     "who": "hana",
+     "do": "face",
+     "at": "w10",
+     "face": "sus"
+    }
+   ],
+   "flying": {
+    "mayor": 4
+   },
+   "signs": [
+    {
+     "text": "BE QUEEN?",
+     "show": "w17",
+     "color": "#a855f7",
+     "over": "mayor"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "wide",
+     "height": "chest",
+     "az": 60,
+     "follow": true
+    },
+    {
+     "at": "w10",
+     "on": [
+      "mayor",
+      "hana"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "not_shown": {
+    "queen": "the mayor offers to make her queen: sign BE QUEEN?"
+   }
+  },
+  {
+   "text": "She shook her head.",
+   "set": "school_front",
+   "place": {
+    "hana": [
+     0,
+     0.5,
+     0,
+     0.7
+    ]
+   },
+   "do": [
+    {
+     "who": "hana",
+     "do": "look",
+     "at": 0,
+     "turn": -25
+    },
+    {
+     "who": "hana",
+     "do": "look",
+     "at": "w2",
+     "turn": 25
+    },
+    {
+     "who": "hana",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "The mailbox started bending.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     1.6,
+     1.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "at": "w2",
+     "h": 2.2,
+     "dur": 0.5
+    }
+   ],
+   "flying": {
+    "kai": 1.2
+   },
+   "props": [
+    {
+     "prop": "mailbox",
+     "name": "mailbox",
+     "pos": [
+      0,
+      1.5,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "prop:mailbox"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Mom drifted higher.",
+   "set": "driveway",
+   "place": {
+    "june": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "june",
+     "do": "fly",
+     "at": "w1",
+     "h": 13,
+     "dur": 1.2
+    },
+    {
+     "who": "june",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "june",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true
+    }
+   ],
+   "flying": {
+    "june": 8
+   },
+   "props": [
+    {
+     "prop": "chimney",
+     "name": "chimney",
+     "pos": [
+      0,
+      -3,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "june",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That's when I realized the town didn't need more truth.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     1.6,
+     1.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w3",
+     "yaw": 30
+    }
+   ],
+   "flying": {
+    "kai": 2.2
+   },
+   "props": [
+    {
+     "prop": "mailbox",
+     "name": "mailbox",
+     "pos": [
+      0,
+      1.5,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "It needed weight.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     1.6,
+     1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "flying": {
+    "kai": 2.2
+   },
+   "props": [
+    {
+     "prop": "mailbox",
+     "name": "mailbox",
+     "pos": [
+      0,
+      1.5,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "signs": [
+    {
+     "text": "WEIGHT",
+     "show": "w2",
+     "color": "#facc15",
+     "over": "kai"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "\"Hana!\" I yelled.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     1.6,
+     1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -4,
+      4
+     ]
+    }
+   ],
+   "flying": {
+    "kai": 2.2
+   },
+   "props": [
+    {
+     "prop": "mailbox",
+     "name": "mailbox",
+     "pos": [
+      0,
+      1.5,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "\"Don't tell me. Ever.\"",
+   "set": "school_front",
+   "place": {
+    "hana": [
+     0,
+     0.5,
+     0,
+     0.7
+    ]
+   },
+   "do": [
+    {
+     "who": "hana",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "hana",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "DON'T TELL ME. EVER.",
+     "show": "w0",
+     "color": "#ffffff",
+     "over": "hana"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "She grabbed the rope off the flagpole and threw it up.",
+   "set": "school_front",
+   "place": {
+    "hana": [
+     -1.5,
+     0.8,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "hana",
+     "do": "hold",
+     "at": "w2",
+     "item": "rope"
+    },
+    {
+     "who": "hana",
+     "do": "pose",
+     "at": "w8",
+     "face": "angry",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "hana",
+     "do": "sfx",
+     "at": "w8",
+     "name": "whoosh"
+    }
+   ],
+   "props": [
+    {
+     "prop": "flagpole",
+     "name": "flagpole",
+     "pos": [
+      -4,
+      -2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "hana",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "prop:flagpole",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "hana",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Everyone grabbed on.",
+   "set": "baseplate",
+   "place": {
+    "kai": [
+     -4,
+     0,
+     10
+    ],
+    "june": [
+     0,
+     -2,
+     0
+    ],
+    "ben": [
+     4,
+     0,
+     -10
+    ],
+    "mayor": [
+     7,
+     -3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "rope",
+     "arm": "down"
+    },
+    {
+     "who": "june",
+     "do": "hold",
+     "at": 0,
+     "item": "rope",
+     "arm": "down"
+    },
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "rope",
+     "arm": "down"
+    },
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "rope",
+     "arm": "down"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "june",
+     "do": "face",
+     "at": "w1",
+     "face": "happy"
+    }
+   ],
+   "flying": {
+    "kai": 9,
+    "june": 11,
+    "ben": 10,
+    "mayor": 12
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "june",
+      "ben"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Hana sank to her knees, holding the whole town like a bunch of balloons.",
+   "set": "school_front",
+   "place": {
+    "hana": [
+     0,
+     1,
+     0
+    ],
+    "kai": [
+     -3,
+     -3,
+     10
+    ],
+    "june": [
+     2.5,
+     -4,
+     -10
+    ],
+    "ben": [
+     -6,
+     -5,
+     15
+    ],
+    "mayor": [
+     6,
+     -6,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "hana",
+     "do": "hold",
+     "at": 0,
+     "item": "rope"
+    },
+    {
+     "who": "hana",
+     "do": "pose",
+     "at": 0,
+     "face": "pain",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "hana",
+     "do": "sink",
+     "at": "w2",
+     "to": 1.3,
+     "slam": true
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "june",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true
+    }
+   ],
+   "flying": {
+    "kai": 14,
+    "june": 16,
+    "ben": 15,
+    "mayor": 17
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "hana",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": [
+      "hana",
+      "kai",
+      "june"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "One by one, she pulled us down.",
+   "set": "school_front",
+   "place": {
+    "hana": [
+     0,
+     1,
+     0,
+     1.3
+    ],
+    "kai": [
+     -4,
+     -1,
+     10
+    ],
+    "june": [
+     4,
+     -1.5,
+     -10
+    ],
+    "ben": [
+     -8,
+     -2.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "hana",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "pain",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "land",
+     "at": "w0"
+    },
+    {
+     "who": "june",
+     "do": "land",
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "land",
+     "at": "w4"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "june",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "flying": {
+    "kai": 5,
+    "june": 6,
+    "ben": 7
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "hana",
+      "kai",
+      "june"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now Hana's secret is the heaviest thing in town.",
+   "set": "school_front",
+   "place": {
+    "hana": [
+     0,
+     1,
+     0,
+     1.3
+    ],
+    "kai": [
+     3.5,
+     -1,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "hana",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "HEAVIEST THING IN TOWN",
+     "show": "w4",
+     "color": "#facc15",
+     "over": "hana"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And every morning, I still ask her what it is.",
+   "set": "driveway",
+   "place": {
+    "kai": [
+     -2,
+     1,
+     -15
+    ],
+    "hana": [
+     2,
+     1,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug",
+     "face": "talk"
+    },
+    {
+     "who": "hana",
+     "do": "pose",
+     "at": "w5",
+     "pose": "arms_crossed",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "show": "w6",
+     "color": "#facc15",
+     "size": 1.4,
+     "over": "kai"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "hana"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ]
+}

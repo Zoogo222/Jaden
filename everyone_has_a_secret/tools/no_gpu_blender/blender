@@ -1,0 +1,5 @@
+#!/bin/bash
+# Stand-in "blender" command: runs the engine's Blender scripts through the bpy module in a Python venv.
+# Set BPY_PYTHON to that venv's python (default: ./bvenv/bin/python next to this file).
+HERE="$(cd "$(dirname "$0")" && pwd)"
+exec "${BPY_PYTHON:-$HERE/bvenv/bin/python}" "$HERE/shim.py" "$@"

@@ -1,0 +1,230 @@
+diff --git a/bounce/core/picture_words.json b/bounce/core/picture_words.json
+index 960043f..3fbf565 100644
+--- a/bounce/core/picture_words.json
++++ b/bounce/core/picture_words.json
+@@ -995,6 +995,92 @@
+     "verb:run",
+     "prop:finish_ribbon"
+    ]
++  },
++  {
++   "words": [
++    "rope"
++   ],
++   "need": [
++    "prop:rope",
++    "held:rope"
++   ]
++  },
++  {
++   "words": [
++    "flagpole"
++   ],
++   "need": [
++    "prop:flagpole"
++   ]
++  },
++  {
++   "words": [
++    "mailbox"
++   ],
++   "need": [
++    "prop:mailbox"
++   ]
++  },
++  {
++   "words": [
++    "tree"
++   ],
++   "need": [
++    "prop:tree",
++    "set:park"
++   ]
++  },
++  {
++   "words": [
++    "chimney"
++   ],
++   "need": [
++    "prop:chimney"
++   ]
++  },
++  {
++   "words": [
++    "clouds",
++    "cloud"
++   ],
++   "need": [
++    "prop:cloud"
++   ]
++  },
++  {
++   "words": [
++    "podium"
++   ],
++   "need": [
++    "prop:podium"
++   ]
++  },
++  {
++   "words": [
++    "armchair"
++   ],
++   "need": [
++    "prop:armchair"
++   ]
++  },
++  {
++   "words": [
++    "flashlights",
++    "flashlight"
++   ],
++   "need": [
++    "held:flashlight",
++    "prop:flashlight"
++   ]
++  },
++  {
++   "words": [
++    "clock"
++   ],
++   "need": [
++    "prop:clock_tower",
++    "prop:clock tower"
++   ]
+   }
+  ]
+ }
+\ No newline at end of file
+diff --git a/bounce/core/propinfo.py b/bounce/core/propinfo.py
+index 505fd48..e780732 100644
+--- a/bounce/core/propinfo.py
++++ b/bounce/core/propinfo.py
+@@ -71,6 +71,16 @@ PROPS = {
+     "map_pile":     dict(size=(3.0, 2.0, 0.4)),
+     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
+     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
++    "rope":         dict(size=(0.3, 0.3, 14.0), hand=True, grip=(0.0, 0.0, -1.7), hold_rot=(180.0, 0.0, 0.0)),
++    "flashlight":   dict(size=(0.6, 0.6, 1.3), hand=True),
++    "flagpole":     dict(size=(4.0, 1.8, 16.5)),
++    "mailbox":      dict(size=(1.4, 2.4, 4.8)),
++    "tree":         dict(size=(10.0, 9.0, 15.0)),
++    "chimney":      dict(size=(10.4, 7.6, 7.8)),
++    "cloud":        dict(size=(11.0, 4.0, 5.0)),
++    "podium":       dict(size=(3.0, 2.2, 4.1)),
++    "armchair":     dict(size=(3.6, 3.2, 3.9)),
++    "clock_tower":  dict(size=(8.0, 8.0, 28.0)),
+ }
+ HAND = {k for k, v in PROPS.items() if v.get("hand")}
+ 
+@@ -90,6 +100,7 @@ SEATS = {
+     "school_front": {"bench": (30.0, 3.9, 0.0, 1.6)},
+     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
+     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
++    "baseplate_night": {"armchair": (0.0, -0.4, 0.0, 1.55)},
+ }
+ SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66
+ 
+diff --git a/bounce/render/proplib.py b/bounce/render/proplib.py
+index 87e808e..e017f83 100644
+--- a/bounce/render/proplib.py
++++ b/bounce/render/proplib.py
+@@ -606,12 +606,97 @@ def finish_ribbon(k):
+         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
+ 
+ 
++# ------------------------------------------------------------------ everyone_has_a_secret parts 2-3 (2026-12-19)
++def rope(k):
++    """Held rope that runs on past the fist (up into the sky when the arms are raised)."""
++    k.cyl(0.13, 14.0, (0, 0, 7.0), "#d6c7a1", sides=10, rough=0.9, bevel=0.0)
++    for i in range(14):
++        k.torus(0.15, 0.04, (0, 0, 0.5 + i), "#b8a67e", seg=10, ring=5)
++
++
++def flashlight(k):
++    k.cyl(0.22, 1.3, (0, 0, 0), "#1f2937", sides=14, rough=0.4)
++    k.cyl(0.32, 0.35, (0, 0, 0.75), "#374151", r2=0.26, sides=14, rough=0.4)
++    k.cyl(0.27, 0.05, (0, 0, 0.94), "#fff7c2", sides=14, emit=6.0, bevel=0.0)
++
++
++def flagpole(k):
++    k.cyl(0.9, 0.4, (0, 0, 0.2), "#94a3b8", sides=16)
++    k.cyl(0.18, 16.0, (0, 0, 8.0), "#e5e7eb", sides=12, rough=0.3)
++    k.sphere(0.35, (0, 0, 16.2), "#facc15", rough=0.3)
++    k.box((3.6, 0.08, 2.3), (1.9, 0, 14.4), "#ef4444", rough=0.7, bevel=0.0)
++    k.box((1.3, 0.09, 1.1), (0.75, 0, 15.0), "#2563eb", rough=0.7, bevel=0.0)
++    k.cyl(0.04, 15.0, (0.35, 0, 7.6), "#d6c7a1", sides=6, bevel=0.0)
++
++
++def mailbox(k):
++    k.box((0.35, 0.35, 3.0), (0, 0, 1.5), "#6b4a2b", rough=0.8)
++    k.box((1.3, 2.2, 1.2), (0, 0, 3.5), "#1d4ed8", rough=0.4, bevel=0.15)
++    k.cyl(0.65, 2.2, (0, 0, 4.1), "#1d4ed8", rot=(90, 0, 0), sides=20, rough=0.4)
++    k.box((0.08, 0.2, 0.9), (0.72, 0.6, 4.3), "#ef4444", bevel=0.0)
++
++
++def tree(k):
++    k.cyl(0.9, 9.0, (0, 0, 4.5), "#7a4a2c", r2=0.6, sides=12, rough=0.9)
++    for (x, y, z, r) in ((0, 0, 10.5, 4.2), (2.6, 0.8, 8.8, 3.0), (-2.6, -0.6, 9.0, 3.0), (0.4, -2.2, 12.6, 2.8),
++                         (-0.8, 2.0, 12.0, 2.6)):
++        k.sphere(r, (x, y, z), "#3fa548", rough=0.8)
++    k.box((4.0, 0.5, 0.5), (2.6, 0, 7.4), "#7a4a2c", rot=(0, -25, 0), rough=0.9, bevel=0.05)
++
++
++def chimney(k):
++    """A chunk of house roof with a brick chimney, for things floating past rooftops."""
++    k.box((10.0, 7.0, 0.6), (0, 1.8, 3.0), "#7f1d1d", rot=(30, 0, 0), rough=0.8)
++    k.box((10.0, 7.0, 0.6), (0, -1.8, 3.0), "#991b1b", rot=(-30, 0, 0), rough=0.8)
++    k.box((10.4, 7.6, 3.0), (0, 0, 0.6), "#f1e3c6", rough=0.7)
++    k.box((1.8, 1.8, 5.0), (2.5, 1.2, 5.0), "#b45309", rough=0.9)
++    k.box((2.2, 2.2, 0.4), (2.5, 1.2, 7.6), "#78350f", rough=0.9)
++
++
++def cloud(k):
++    for (x, y, z, r) in ((0, 0, 0, 2.6), (2.6, 0, -0.4, 2.0), (-2.6, 0.2, -0.5, 2.1), (1.2, 0.4, 1.2, 1.9),
++                         (-1.0, -0.3, 1.0, 1.8), (4.4, 0, -0.9, 1.3), (-4.3, 0, -0.9, 1.3)):
++        k.sphere(r, (x, y, z), "#ffffff", scale=(1, 0.8, 0.8), rough=0.95)
++
++
++def podium(k):
++    k.box((3.0, 2.2, 0.3), (0, 0, 0.15), "#5b3a22", rough=0.6)
++    k.box((2.2, 1.6, 3.4), (0, 0, 2.0), "#7c4a2b", rough=0.55)
++    k.box((2.8, 2.0, 0.3), (0, 0.25, 3.8), "#5b3a22", rot=(-15, 0, 0), rough=0.55)
++    k.cyl(0.6, 0.06, (0, 0.82, 2.4), "#facc15", rot=(90, 0, 0), sides=24, rough=0.3, bevel=0.0)
++
++
++def armchair(k):
++    red = "#b91c1c"
++    k.box((3.4, 3.0, 1.4), (0, 0, 0.9), red, rough=0.8, bevel=0.2)
++    k.box((3.4, 0.9, 3.4), (0, -1.5, 2.2), red, rough=0.8, bevel=0.25)
++    for x in (-1.6, 1.6):
++        k.box((0.7, 3.0, 2.2), (x, 0, 1.6), "#991b1b", rough=0.8, bevel=0.2)
++    for x in (-1.4, 1.4):
++        for y in (-1.2, 1.2):
++            k.cyl(0.15, 0.3, (x, y, 0.15), "#3f2a1a", sides=8)
++
++
++def clock_tower(k):
++    k.box((7.0, 7.0, 22.0), (0, 0, 11.0), "#cbd5e1", rough=0.7)
++    k.box((8.0, 8.0, 1.0), (0, 0, 22.5), "#94a3b8", rough=0.7)
++    k.box((8.0, 8.0, 0.8), (0, 0, 0.4), "#94a3b8", rough=0.7)
++    k.cyl(5.6, 5.0, (0, 0, 25.5), "#1e3a8a", r2=0.2, sides=4, rot=(0, 0, 45), rough=0.6)
++    for y, rz in ((3.55, 0), (-3.55, 180)):
++        k.cyl(2.6, 0.15, (0, y, 17.5), "#fef9c3", rot=(90, 0, rz), sides=32, emit=0.4, bevel=0.0)
++        k.box((0.25, 0.1, 1.9), (0, y * 1.03, 18.3), "#111827", bevel=0.0)
++        k.box((1.5, 0.1, 0.25), (0.6, y * 1.03, 17.5), "#111827", bevel=0.0)
++    for x in (-2.0, 0.0, 2.0):
++        k.box((1.0, 7.2, 2.4), (x, 0, 8.0), "#1e293b", rough=0.3)
++
++
+ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
+     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
+     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
+     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
+     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
+-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
++    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon rope flashlight flagpole mailbox tree chimney cloud podium armchair "
++    "clock_tower").split()}
+ 
+ 
+ def build(name, parent=None):
