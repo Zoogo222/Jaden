@@ -15,40 +15,65 @@
    "text": "In this town, if anyone says your secret out loud, you sink.",
    "set": "school_hall",
    "place": {
-    "jax": [
-     -9,
-     1.0,
+    "ben": [
+     -12,
+     2.0,
      -90
     ],
+    "jax": [
+     3,
+     1.0,
+     20
+    ],
     "zoe": [
-     5,
-     0.5,
-     -60
+     9,
+     1.0,
+     -50
     ]
    },
    "do": [
     {
-     "who": "jax",
+     "who": "ben",
      "do": "run",
-     "at": "w0",
+     "at": 0,
      "to": [
-      -1,
-      1.0
+      -4,
+      2.0
      ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "at": "w1+0.1",
+     "to": 6.5,
+     "slam": true,
+     "dur": 0.35
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
     },
     {
      "who": "zoe",
      "do": "point",
-     "at": "w3",
+     "at": "w5",
      "xy": [
-      -1,
+      3,
       1.0
      ]
     },
     {
      "who": "zoe",
      "do": "face",
-     "at": "w4",
+     "at": "w5",
      "face": "grin"
     },
     {
@@ -60,15 +85,10 @@
     {
      "who": "jax",
      "do": "sink",
-     "at": "w10",
+     "at": "w11",
      "to": 6.5,
      "slam": true,
      "dur": 0.4
-    },
-    {
-     "who": "zoe",
-     "do": "shock",
-     "at": "w11"
     }
    ],
    "sfx": [
@@ -84,27 +104,32 @@
    ],
    "shots": [
     {
-     "on": "jax",
+     "on": "ben",
      "at": 0,
      "size": "medium",
      "height": "chest",
-     "az": 15,
-     "follow": true
+     "az": 55,
+     "follow": true,
+     "kick": "w1+0.15"
+    },
+    {
+     "on": [
+      "jax",
+      "zoe"
+     ],
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
     },
     {
      "on": "jax",
-     "at": "w8",
-     "size": "medium",
+     "at": "w10",
+     "size": "wide",
      "height": "chest",
-     "az": 25,
-     "kick": "w10+0.05"
-    },
-    {
-     "on": "zoe",
-     "at": "w11",
-     "size": "medium",
-     "height": "chest",
-     "az": 0
+     "az": 0,
+     "kick": "w11+0.05"
     }
    ]
   },
@@ -114,9 +139,9 @@
    "look": "room",
    "place": {
     "dad": [
-     0,
+     3.2,
      0.5,
-     0
+     -15
     ]
    },
    "props": [
@@ -550,6 +575,34 @@
    "life": [
     2,
     0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "nora"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "nora",
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "at": "w5",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
    ]
   },
   {
