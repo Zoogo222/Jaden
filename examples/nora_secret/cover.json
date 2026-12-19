@@ -1,0 +1,10 @@
+{
+ "title": ["NORA'S", "SECRET"],
+ "badge": "PART 2",
+ "background": {"clip": "everyone_has_a_secret", "video": "out.mp4", "at": 42.9},
+ "characters": [
+  {"avatar": "jax", "face": "evil", "pose": "arms_crossed", "yaw": 15, "x": 900, "bottom": 1560, "height": 780},
+  {"avatar": "nora", "face": "scream", "pose": "both_arms_up", "yaw": 5, "x": 560, "bottom": 1660, "height": 1000, "sunk": 0.3},
+  {"avatar": "red", "face": "shock", "pose": "hands_on_face", "yaw": -20, "x": 190, "bottom": 1930, "height": 820}
+ ]
+}

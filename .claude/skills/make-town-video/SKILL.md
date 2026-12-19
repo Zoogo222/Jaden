@@ -1,6 +1,6 @@
 ---
 name: make-town-video
-description: Make a finished vertical "In this town..." Roblox-style story Short from an idea or a script, start to finish (script, characters, staging, voice, checks, render). Use when the user says "make a video", gives an "in this town / in this world" idea, pastes a script, or says "render it". Talks to the user like a beginner and does all the commands for them.
+description: Make a finished vertical "In this town..." Roblox-style story Short from an idea or a script, start to finish (script, characters, staging, voice, checks, render, cover image, post for socials). Use when the user says "make a video", gives an "in this town / in this world" idea, pastes a script, or says "render it". Talks to the user like a beginner and does all the commands for them.
 ---
 
 # Make a town story video
@@ -97,10 +97,44 @@ python make_video.py final <name>
 
 Run it in the background if you can. If the computer struggles, set `"render_jobs": 1` in settings.json.
 
-## 8. Done!
+## 8. Cover image
 
-- Tell them the file: `bounce/clips/<name>/out.mp4` (1080x1920, ready for YouTube Shorts / TikTok). Open the
-  folder for them if you can.
+Every video gets a cover (thumbnail). Tell the user: "Making a cover picture for your video."
+
+```
+python make_video.py cover <name>
+```
+
+The first run writes a starter `bounce/clips/<name>/cover.json`; edit it, then run again. Format: the docstring of
+`bounce/tools/cover.py`; examples: `examples/*/cover.json`. Make it click-worthy:
+- **Title:** 2-4 words, the last line is the big yellow one ("NORA'S" / "SECRET"). Add `"badge": "PART 2"` for sequels.
+- **Characters:** 2-3, big, each with ONE strong emotion (scream, shock, evil). Never cover a face (with the title
+  or another character). The one the title is about goes in the middle.
+- **Show the rule:** `"sunk"` puts someone in a crater; pick the pose that IS the premise.
+- **Background:** a moment of the video (`"at"` seconds) that shows the place, blurred automatically.
+
+Look at `cover.png` yourself. Check that faces are visible, the title reads, and nothing is cut off. Fix and re-run.
+Then copy it to `covers/<name>.png`. Characters are cached in `cover_chars/`; `--redo` re-draws them.
+
+## 9. Post for socials
+
+Write `scripts/<name>_socials.md` (example: `scripts/nora_secret_socials.md`). Give the user the text, ready to paste:
+
+- **YouTube Shorts:** 3 title options (under 60 characters, the rule or the twist, at most one word in CAPS, one
+  emoji); a description of 2-3 short lines (the rule + the hook, no spoilers of the ending), then "Part N soon" if
+  there is a next part and the name of the previous part if there is one; 5-7 hashtags
+  (#roblox #robloxstory #inthistown #shorts + 2-3 about the story).
+- **TikTok:** one line under 150 characters + 5-7 hashtags (#fyp instead of #shorts).
+- **Instagram Reels:** 2 short lines + "Part N soon" + 5-6 hashtags (#reels).
+- **Pinned comment:** a question that makes people reply (their own guess, their own version of the rule).
+
+Rules: kid-safe, no spoilers of the twist in titles, no real people or brands besides the platform tags, no
+"follow for more" begging. Match the video's own words where you can.
+
+## 10. Done!
+
+- Tell them the files: the video `bounce/clips/<name>/out.mp4` (1080x1920, ready for YouTube Shorts / TikTok), the
+  cover `covers/<name>.png` and the post `scripts/<name>_socials.md`. Open the folder for them if you can.
 - Say what you checked (the pictures) and what you could not (you can't hear it): ask them to listen to the voice.
 - **Music (optional):** without a music file, a soft background bed is made automatically. For real music: free
   instrumental tracks from the YouTube Audio Library (studio.youtube.com -> Audio library) or pixabay.com/music.

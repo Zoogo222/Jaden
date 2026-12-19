@@ -1,0 +1,9 @@
+{
+ "title": ["EVERYONE HAS A", "SECRET"],
+ "badge": "",
+ "background": {"video": "out.mp4", "at": 42.9},
+ "characters": [
+  {"avatar": "red", "face": "shock", "pose": "hands_on_head", "yaw": -15, "x": 250, "bottom": 1850, "height": 1000},
+  {"avatar": "mayor", "face": "scream", "pose": "both_arms_up", "yaw": 10, "x": 690, "bottom": 1650, "height": 1250, "sunk": 0.45}
+ ]
+}

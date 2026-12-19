@@ -39,6 +39,7 @@ python make_video.py voice <name> --target <sec>     narration (free voice by de
 python make_video.py check <name>                    finds staging problems: fix every one
 python make_video.py preview <name>                  quick low-res render + contact sheets to look at
 python make_video.py final <name>                    full 1080x1920 -> bounce/clips/<name>/out.mp4
+python make_video.py cover <name>                    cover image -> bounce/clips/<name>/cover.png (from cover.json)
 python new_character.py ...                          make a character (see CHARACTERS.md)
 ```
 
@@ -53,6 +54,8 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 - **No overlaps, no back-of-head shots, nothing blocked or tiny.** `check` reports all of it.
 - If the user gives their own script, use it word for word unless they ask for changes.
 - You cannot hear the audio. Say so, and ask the user to listen to the voice and music.
+- **Every video ships with a cover and a post:** `covers/<name>.png` (`make_video.py cover`) and
+  `scripts/<name>_socials.md` (titles, descriptions, hashtags, pinned comment). See the `make-town-video` skill.
 
 ## Map
 
@@ -67,4 +70,6 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 | `bounce/tools/plan_story.py` | plan.json format (docstring) -> animated segments |
 | `bounce/render/`, `bounce/render/setlib/` | sets (built-in and saved) |
 | `examples/demo/` | the smallest complete example (script.txt + plan.json) |
+| `bounce/tools/cover.py`, `covers/` | cover images (format in the docstring) / the finished covers |
+| `scripts/` | scripts (`<name>.md`) and posts for socials (`<name>_socials.md`) |
 | `assets/` | characters, set models, sounds, textures, fonts |

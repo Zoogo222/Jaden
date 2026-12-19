@@ -14,6 +14,8 @@
     python make_video.py cast                                   list the characters you can use
     python make_video.py demo [--final]                         make the built-in test video (checks everything works)
     python make_video.py post <name>                            redo grade / captions / sound mix only
+    python make_video.py cover <name> [--redo]                  cover image -> bounce/clips/<name>/cover.png (from cover.json,
+                                                                see bounce/tools/cover.py; --redo re-draws the characters)
     python make_video.py dub <name>_es                          translated copy of a finished clip: needs
                                                                 beats_es.json (one line per source beat); voice from
                                                                 audio/vo_raw.* or the voice in settings.json; reuses the
@@ -231,13 +233,13 @@ def cmd_cast():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["new", "voice", "check", "preview", "final", "post", "dub", "cast", "demo"])
+    ap.add_argument("cmd", choices=["new", "voice", "check", "preview", "final", "post", "dub", "cast", "demo", "cover"])
     ap.add_argument("name", nargs="?")
     ap.add_argument("--script")
     ap.add_argument("--text")
     ap.add_argument("--target", type=float, default=89.0)
     ap.add_argument("--jobs", default=None)
-    ap.add_argument("--redo", action="store_true", help="voice: make a new voice even if one exists")
+    ap.add_argument("--redo", action="store_true", help="voice: make a new voice even if one exists; cover: re-draw characters")
     ap.add_argument("--final", action="store_true", help="demo: full quality 1080x1920")
     a = ap.parse_args()
     if a.cmd == "cast":
@@ -265,6 +267,9 @@ def main():
         cmd_dub(a)
     elif a.cmd == "post":
         _render(a, ["--only-post"])
+    elif a.cmd == "cover":
+        cmd = [sys.executable, os.path.join(B, "tools", "cover.py"), clip_dir(a.name)] + (["--redo"] if a.redo else [])
+        subprocess.run(cmd, check=True)
 
 
 if __name__ == "__main__":
