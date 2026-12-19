@@ -1,0 +1,2066 @@
+{
+ "cast": {
+  "leo": "red",
+  "nora": "nora",
+  "grandma": "grandma",
+  "dad": "dad",
+  "fogg": "fogg",
+  "mayor": "mayor",
+  "zoe": "zoe",
+  "ben": "ben",
+  "kai": "kai",
+  "jax": "jax"
+ },
+ "beats": [
+  {
+   "text": "In this town, if anyone says your secret out loud, you sink.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -6,
+     1.0,
+     -90
+    ],
+    "zoe": [
+     6,
+     1.5,
+     -40
+    ],
+    "ben": [
+     12,
+     1.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "jump",
+     "at": 0,
+     "dx": 5,
+     "dy": 0,
+     "height": 4
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "at": "w3",
+     "to": 6.5,
+     "slam": true,
+     "dur": 0.35
+    },
+    {
+     "who": "zoe",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      -1,
+      1.0
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w9",
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "at": "w11",
+     "to": 6.5,
+     "slam": true,
+     "dur": 0.35
+    }
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "follow": true,
+     "kick": "w3+0.05"
+    },
+    {
+     "on": "zoe",
+     "at": "w5",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "on": "ben",
+     "at": "w9",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w11+0.05"
+    },
+    {
+     "on": "zoe",
+     "at": "w11+0.4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Somebody wrote the mayor's list of every secret in town.",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0,
+     5.4
+    ],
+    "leo": [
+     -3,
+     1.0,
+     25
+    ]
+   },
+   "props": [
+    {
+     "prop": "map_paper",
+     "name": "list",
+     "pos": [
+      1.6,
+      1.8,
+      0.05
+     ],
+     "yaw": 10
+    }
+   ],
+   "not_shown": {
+    "wrote": "nobody knows who wrote it yet"
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      1.6,
+      1.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mayor"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:list",
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Nora and I had to find out who.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -2,
+     1.0,
+     20
+    ],
+    "nora": [
+     2,
+     1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hips",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "nora"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Our first clue?",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     -2,
+     0,
+     20
+    ],
+    "nora": [
+     2,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "nora"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The list smelled like cookies.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     -2,
+     0,
+     20
+    ],
+    "nora": [
+     2,
+     0,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookies",
+     "on": "desk"
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w2",
+     "face": "love"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "on": [
+      "nora",
+      "prop:cookies"
+     ],
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So my dad was suspect number one.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     3,
+     0.5,
+     -15
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie",
+     "until": "w6+0.3"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "dad",
+      "prop:cookie jar"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "dad",
+     "at": "w4",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w4+0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But Dad can't even spell cookie.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     3,
+     0.5,
+     -15
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w2",
+     "pose": "headscrub",
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "dad",
+      "prop:cookie jar"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then every mailbox in town got a brand new list.",
+   "set": "driveway",
+   "place": {
+    "fogg": [
+     -6,
+     10,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "map_paper",
+     "name": "list",
+     "pos": [
+      3,
+      12,
+      0.05
+     ],
+     "yaw": 30
+    }
+   ],
+   "not_shown": {
+    "mailbox": "the mailman is delivering them"
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag"
+    },
+    {
+     "who": "fogg",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3,
+      10
+     ]
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    },
+    {
+     "on": [
+      "fogg",
+      "prop:list"
+     ],
+     "at": "w7",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Kids started sinking all over the street.",
+   "set": "school_front",
+   "place": {
+    "zoe": [
+     -7,
+     1.0,
+     10
+    ],
+    "jax": [
+     0,
+     1.0,
+     0
+    ],
+    "ben": [
+     7,
+     1.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "at": "w1",
+     "to": 6.5,
+     "slam": true
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w1",
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "at": "w2+0.2",
+     "to": 6.5,
+     "slam": true
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "at": "w4",
+     "to": 6.5,
+     "slam": true
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "zoe",
+      "jax",
+      "ben"
+     ],
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Even Mr. Fogg the mailman sank, mailbag and all.",
+   "set": "driveway",
+   "place": {
+    "fogg": [
+     0,
+     10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "fogg",
+     "do": "sink",
+     "at": "w4",
+     "to": 6.5,
+     "slam": true
+    }
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w4+0.05"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nora grabbed one of the lists.",
+   "set": "driveway",
+   "place": {
+    "nora": [
+     0,
+     10,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "map_paper",
+     "name": "lists",
+     "pos": [
+      1.5,
+      11.5,
+      0.05
+     ],
+     "yaw": 30
+    }
+   ],
+   "do": [
+    {
+     "who": "nora",
+     "do": "hold",
+     "at": "w1",
+     "item": "map_paper"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "nora",
+      "prop:lists"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "nora",
+     "at": "w2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "At the very bottom, it said, love, Grandma.",
+   "set": "driveway",
+   "place": {
+    "nora": [
+     -2,
+     10,
+     25
+    ],
+    "leo": [
+     2,
+     10,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     "w6",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": [
+      "nora",
+      "leo"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "at": "w6",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My grandma.",
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     0,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "grandma",
+     "do": "wave",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She hears everything at bingo.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     -2,
+     1.0,
+     20
+    ],
+    "dad": [
+     3,
+     1.0,
+     -20
+    ]
+   },
+   "not_shown": {
+    "bingo": "no bingo hall: grandma listens in at home"
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w1",
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "grandma",
+      "dad"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "grandma",
+     "at": "w2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And her kitchen always smells like cookies.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     3,
+     0.5,
+     -15
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0
+    },
+    {
+     "prop": "plate_stack",
+     "name": "cookies",
+     "on": "dining_table",
+     "x": -4
+    }
+   ],
+   "not_shown": {
+    "kitchen": "her dining room stands in for the kitchen"
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "eat",
+     "at": "w1",
+     "item": "cookie",
+     "until": "w6+0.3"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w3",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "grandma",
+      "prop:cookie jar"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:cookies",
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And she can't sink, because she said her own secret first.",
+   "set": "school_front",
+   "place": {
+    "grandma": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "not_shown": {
+    "sink": "the line says she can NOT sink"
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w2",
+     "pose": "arms_crossed",
+     "face": "smug"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Back in nineteen sixty two.",
+   "set": "school_front",
+   "place": {
+    "grandma": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "signs": [
+    {
+     "text": "1962",
+     "over": "grandma",
+     "show": "w2"
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then Grandma grabbed the mayor's microphone.",
+   "set": "school_front",
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.7,
+      0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": "w2",
+     "item": "map_paper"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w2",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "grandma",
+      "prop:microphone"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "She had one more secret to read.",
+   "set": "school_front",
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.7,
+      0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w3",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Mine.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "If she read it, I'd sink forever.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "not_shown": {
+    "sink": "it hasn't happened: it's what Leo fears"
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "face": "scream"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Nora grabbed my hand and held on tight.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -1.6,
+     1.0,
+     30
+    ],
+    "nora": [
+     1.6,
+     1.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hug",
+     "at": "w1",
+     "to": "leo"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w1",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "nora"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "That's when I realized why Grandma did all this.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "at": "w5",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nobody ever came to visit her.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 3
+    }
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "pose_at": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I said my newest secret first.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.7,
+      0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "prop:microphone"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "I miss my grandma.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.7,
+      0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The whole street went quiet.",
+   "set": "school_front",
+   "place": {
+    "nora": [
+     -5,
+     2.0,
+     20
+    ],
+    "dad": [
+     0,
+     2.5,
+     0
+    ],
+    "fogg": [
+     5,
+     2.0,
+     -20,
+     4.0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "nora",
+      "dad",
+      "fogg"
+     ],
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Grandma dropped the microphone.",
+   "set": "school_front",
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.7,
+      0.6,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       1.7,
+       0.6,
+       0,
+       0,
+       0
+      ],
+      [
+       "w1",
+       1.7,
+       0.6,
+       0,
+       0,
+       0
+      ],
+      [
+       "w1+0.35",
+       1.9,
+       1.4,
+       0,
+       0,
+       88
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face",
+     "face": "teary"
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     "w1+0.35",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": [
+      "grandma",
+      "prop:microphone"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She dropped the list too.",
+   "set": "school_front",
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "map_paper",
+     "name": "list",
+     "pos": [
+      0.8,
+      1.6,
+      0.05
+     ],
+     "yaw": 20,
+     "show": "w2"
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper",
+     "until": "w2"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": [
+      "grandma",
+      "prop:list"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then she gave me the biggest hug in town.",
+   "set": "school_front",
+   "place": {
+    "grandma": [
+     -2.5,
+     1.0,
+     40
+    ],
+    "leo": [
+     2.5,
+     1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hug",
+     "at": "w1",
+     "to": "leo"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "happy"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "gave": "she gives him a hug"
+   }
+  },
+  {
+   "text": "Everybody popped right back out of the ground.",
+   "set": "school_front",
+   "place": {
+    "zoe": [
+     -7,
+     1.0,
+     10,
+     6.5
+    ],
+    "jax": [
+     0,
+     1.0,
+     0,
+     6.5
+    ],
+    "ben": [
+     7,
+     1.0,
+     -10,
+     6.5
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pop",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pop",
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "pop",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "zoe",
+      "jax",
+      "ben"
+     ],
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "pose_at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Even Mr. Fogg, still holding the mail.",
+   "set": "driveway",
+   "place": {
+    "fogg": [
+     0,
+     10,
+     0,
+     6.5
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "fogg",
+     "do": "pop",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "pose_at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now we visit Grandma every Sunday.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     1.0,
+     0
+    ],
+    "leo": [
+     -4,
+     1.0,
+     20
+    ],
+    "nora": [
+     4,
+     1.0,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "wave",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "grandma",
+      "nora"
+     ],
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Me, Nora, and the mayor's hat.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -4,
+     1.0,
+     15
+    ],
+    "nora": [
+     4,
+     1.0,
+     -15
+    ],
+    "mayor": [
+     0,
+     -0.6,
+     0,
+     5.4
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0,
+      -0.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "nora"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": [
+      "mayor",
+      "leo",
+      "nora"
+     ],
+     "at": "w3",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ],
+ "belly": false
+}
