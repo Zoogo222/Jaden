@@ -5,7 +5,8 @@ the [Town Story Engine](https://github.com/CocajolaOffical/town-story-engine).
 
 | file | what |
 |---|---|
-| `out.mp4` | the video: 540x960, about 51 s, narration, one-word captions, sound effects and music |
+| `out_1080x1920.mp4` | **the video to post**: 1080x1920 (upscaled), about 51 s, narration, one-word captions, sound effects, background music |
+| `out.mp4` | the same video at the size it was drawn (540x960) |
 | `thumbnail.png` | cover for Shorts / TikTok / Reels (1080x1920) |
 | `thumbnail_16x9.png` | thumbnail for YouTube / Facebook (1280x720) |
 | `SOCIALS.md` | titles, captions and hashtags for every app, AI thumbnail prompts, **Part 2 and Part 3 scripts**, and prompts to make them |

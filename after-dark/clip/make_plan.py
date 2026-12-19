@@ -14,7 +14,7 @@ DOORS_OPEN_L = dict(prop="door_leaf", name="door", pos=[-16.8, -16.3, 0])
 DOORS_OPEN_R = dict(prop="door_leaf", name="door", pos=[13.2, -16.0, 0])
 
 
-def flies(n, seed, cx, cy, r0, r1, z0, z1, scale=0.38, **kw):
+def flies(n, seed, cx, cy, r0, r1, z0, z1, scale=0.26, **kw):
     rng = random.Random(seed)
     out = []
     for k in range(n):
@@ -37,7 +37,7 @@ def swarm(n, seed, targets, t_go):
         a = rng.uniform(0, 2 * math.pi)
         r = rng.uniform(1.7, 3.0)
         sx, sy = rng.uniform(-22, 22), rng.uniform(-34, -24)
-        out.append(dict(id="sw%d" % k, style="firefly", scale=0.36, at=[round(sx, 2), round(sy, 2), 0],
+        out.append(dict(id="sw%d" % k, style="firefly", scale=0.26, at=[round(sx, 2), round(sy, 2), 0],
                         z=round(rng.uniform(2.0, 5.0), 2), hover=0.35, speed=rng.uniform(16, 24),
                         walk=[[t_go if k < 6 else "%s+%.2f" % (t_go, 0.04 * k),
                                round(tx + r * math.cos(a), 2), round(ty + r * math.sin(a), 2)]]))
@@ -57,10 +57,10 @@ beats = [
          life=[0, 0], not_shown={"after": "-"} if False else None),
     # 1 sunset bell, everybody runs home
     dict(set=V, place={"ben": [10, -2, 90]},
-         do=[{"who": "ben", "do": "run", "to": [-22, -2], "at": "w1"}, {"who": "ben", "do": "face", "face": "terror", "at": "w1"}],
+         do=[{"who": "ben", "do": "run", "to": [-9, -2], "at": "w1"}, {"who": "ben", "do": "face", "face": "terror", "at": "w1"}],
          followers=[{"leader": "ben", "n": 6, "cols": 3, "gap": 4.2, "back": 4.4, "row": 4.0, "gait": "run"}],
          shots=[{"at": 0, "on": "ben", "size": "medium", "height": "chest", "az": 35, "follow": True},
-                {"at": "w5", "on": "ben", "size": "wide", "height": "high", "az": 20, "follow": True}],
+                {"at": "w5", "on": "ben", "size": "medium", "height": "chest", "az": 15, "follow": True}],
          signs=[{"text": "DONG!", "pos": [11, -13, 10.5], "show": "w3", "sfx": "ding"}],
          life=[0, 0], not_shown={"home": "the cabins of the village are their homes; they run to the cabin doors"}),
     # 2 the mailman was late once
@@ -119,6 +119,9 @@ beats = [
     # 9 the bell rang
     dict(set=V, place={"leo": [6, -6, 30]},
          signs=[{"text": "DONG!", "pos": [11, -13, 10.5], "show": "w1", "sfx": "ding"}],
+         frames=[{"name": "bell", "pos": [11, -13, 0], "size": [6, 4, 12]}],
+         shots=[{"at": 0, "on": "prop:bell", "size": "medium", "height": "chest", "az": 0},
+                {"at": "w1+0.3", "on": "leo", "size": "close", "height": "chest", "az": 0}],
          do=[{"who": "leo", "do": "shock", "at": "w1"}],
          life=[0, 0]),
     # 10 everyone slammed their doors
@@ -130,8 +133,8 @@ beats = [
          do=[{"who": "leo", "do": "sfx", "name": "door_close", "gain": 0.8, "at": "w1"},
              {"who": "leo", "do": "sfx", "name": "door_close", "gain": 0.8, "at": "w2"},
              {"who": "leo", "do": "face", "face": "shock", "at": "w2"}],
-         shots=[{"at": 0, "on": "prop:door", "size": "medium", "height": "chest", "az": 0},
-                {"at": "w2", "on": "prop:doors", "size": "medium", "height": "chest", "az": 0}],
+         shots=[{"at": 0, "on": "prop:door", "size": "wide", "height": "chest", "az": 0},
+                {"at": "w2", "on": "prop:doors", "size": "wide", "height": "chest", "az": 0}],
          life=[0, 0]),
     # 11 Mia didn't come back
     dict(set=V, place={"leo": [0, -10, 10]},
@@ -140,9 +143,10 @@ beats = [
          shots=[{"at": 0, "on": "leo", "size": "close", "height": "chest", "az": 5}],
          life=[0, 0]),
     # 12 so I ran out after her
-    dict(set=V, place={"leo": [-12, 0, -60]},
+    dict(set=V, place={"leo": [-12, 0, -114]},
          do=[{"who": "leo", "do": "run", "to": [6, -8], "at": 0},
              {"who": "leo", "do": "face", "face": "angry", "at": "w1"}],
+         shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": 20, "follow": True}],
          life=[0, 0]),
     # 13 the sun went down and the ground cracked open
     dict(set=V, look="night", place={"leo": [3, 1, -20], "mia": [-2.5, -2, 20]},
@@ -160,13 +164,12 @@ beats = [
          life=[0, 0]),
     # 15 the Night Keeper climbs out of the trees
     dict(set=V, look="night", place={"leo": [2, 2, 0], "mia": [-2, 1, 0, 2.4]},
-         turkeys=[dict(id="nk", style=KEEPER, scale=3.0, at=[0, -30, 0], z_keys=[["w0", -22], ["w8", 0]])],
+         turkeys=[dict(id="nk", style=KEEPER, scale=3.0, at=[0, -20, 0], z_keys=[["w0", -22], ["w7", 0]])],
          do=[{"who": "leo", "do": "face", "face": "terror", "at": "w4"},
              {"who": "mia", "do": "face", "face": "scream", "at": "w3"},
              {"who": "leo", "do": "sfx", "name": "metal_heavy", "gain": 0.6, "at": "w5"}],
-         frames=[{"name": "keeper", "pos": [0, -30, 0], "size": [12, 8, 22]}],
-         shots=[{"at": 0, "on": ["leo", "mia"], "size": "medium", "height": "ground", "az": 10},
-                {"at": "w5", "on": "prop:keeper", "size": "wide", "height": "ground", "az": 0}],
+         shots=[{"at": 0, "on": "mia", "size": "medium", "height": "chest", "az": 0},
+                {"at": "w4", "on": "leo", "size": "medium", "height": "ground", "az": 0}],
          life=[0, 0], not_shown={"trees": "the forest of pines is the whole background"}),
     # 16 its eyes glowed red
     dict(set=V, look="night", place={},
@@ -182,19 +185,20 @@ beats = [
              {"who": "dad", "do": "point", "xy": [0, 0], "face": "scream", "at": "w2"},
              {"who": "dad", "do": "sfx", "name": "wood_knock", "gain": 0.6, "at": "w9"}],
          shots=[{"at": 0, "on": "dad", "size": "medium", "height": "chest", "az": 15},
-                {"at": "w6", "on": "prop:door", "size": "medium", "height": "chest", "az": 0}],
+                {"at": "w6", "on": "prop:door", "size": "wide", "height": "chest", "az": 0}],
          life=[0, 0], not_shown={"window": "Dad stands right at his cabin's glowing window"}),
     # 18 I started sinking too
     dict(set=V, look="night", place={"leo": [2, 1, -10], "mia": [-2, 0.5, 15, 2.4]},
          do=[{"who": "leo", "do": "sink", "to": 1.6, "slam": True, "at": "w2"},
              {"who": "leo", "do": "face", "face": "terror", "at": "w2"}],
-         shots=[{"at": 0, "on": ["leo", "mia"], "size": "medium", "height": "chest", "az": 5, "kick": "w2"}],
+         shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": 5, "kick": "w2"}],
          life=[0, 0]),
     # 19 that's when I remembered why I'm always last home
     dict(set=V, look="night", place={"leo": [0, 1, 0, 1.6]},
          do=[{"who": "leo", "do": "face", "face": "terror", "at": 0},
              {"who": "leo", "do": "face", "face": "shock", "at": "w2"},
              {"who": "leo", "do": "face", "face": "grin", "at": "w6"}],
+         shots=[{"at": 0, "on": "leo", "size": "close", "height": "chest", "az": 0}],
          life=[0, 0], not_shown={"home": "flashback line; the cabins behind him are the village homes"}),
     # 20 flashback: I stop every night to watch the fireflies
     dict(set=V, look="dusk", place={"leo": [0, 0, 0]},
@@ -220,8 +224,9 @@ beats = [
              {"who": "mia", "do": "face", "face": "shock", "at": 0},
              {"who": "leo", "do": "sfx", "name": "sparkle", "gain": 0.6, "at": "w8"},
              {"who": "leo", "do": "face", "face": "joy", "at": "w9"}],
-         shots=[{"at": 0, "on": ["leo", "mia"], "size": "wide", "height": "chest", "az": 0},
-                {"at": "w8", "on": ["leo", "mia"], "size": "medium", "height": "chest", "az": 20}],
+         shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": 0},
+                {"at": "w5", "on": "mia", "size": "medium", "height": "chest", "az": 0},
+                {"at": "w8", "on": "leo", "size": "medium", "height": "chest", "az": 20}],
          life=[0, 0], not_shown={"trees": "they pour out of the pine forest behind the kids"}),
     # 24 we glowed like lanterns
     dict(set=V, look="night", place={"leo": [2.2, 1, -10, 1.6], "mia": [-2.2, 1, 10, 2.4]},
@@ -231,11 +236,12 @@ beats = [
              {"who": "leo", "do": "sfx", "name": "sparkle", "gain": 0.6, "at": "w1"}],
          life=[0, 0]),
     # 25 the Night Keeper screamed and sank back into the forest
-    dict(set=V, look="night", place={},
-         turkeys=[dict(id="nk", style=KEEPER, scale=3.0, at=[0, -28, 0], z_keys=[["w4", 0], ["w9", -24]])],
-         frames=[{"name": "keeper", "pos": [0, -28, 0], "size": [12, 8, 22]}],
-         shots=[{"at": 0, "on": "prop:keeper", "size": "wide", "height": "ground", "az": 0}],
-         do=[{"who": "_", "do": "sfx", "name": "metal_heavy", "gain": 0.7, "at": "w3"},
+    dict(set=V, look="night", place={"leo": [0, 2, 0, 1.6]},
+         turkeys=[dict(id="nk", style=KEEPER, scale=3.0, at=[0, -20, 0], z_keys=[["w4", 0], ["w9", -24]])]
+                 + flies(10, 25, 0, 2, 2.4, 3.2, 1.0, 4.5),
+         shots=[{"at": 0, "on": "leo", "size": "medium", "height": "ground", "az": 0}],
+         do=[{"who": "leo", "do": "face", "face": "joy", "at": 0},
+             {"who": "_", "do": "sfx", "name": "metal_heavy", "gain": 0.7, "at": "w3"},
              {"who": "_", "do": "sfx", "name": "whoosh", "gain": 0.6, "at": "w5"}],
          life=[0, 0], not_shown={"sank": "the Night Keeper (a creature) sinks into the ground behind the trees"}),
     # 26 the ground spat us right back out
@@ -244,6 +250,8 @@ beats = [
              {"who": "mia", "do": "pop", "at": "w3"},
              {"who": "leo", "do": "face", "face": "joy", "at": "w4"},
              {"who": "mia", "do": "face", "face": "joy", "at": "w4"}],
+         shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": 0},
+                {"at": "w3", "on": "mia", "size": "medium", "height": "chest", "az": 0}],
          life=[0, 0]),
     # 27 now everybody waits for me after the bell
     dict(set=V, place={"leo": [-9, 3, -90], "ben": [5, -3, -20], "nora": [9.5, 1, -40], "dad": [3, -6, 0],

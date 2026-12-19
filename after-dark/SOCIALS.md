@@ -1,11 +1,11 @@
 # "In This Village, No One Leaves After Dark": posting kit
 
 A series of vertical Roblox-style story Shorts set in a log-cabin village deep in a forest.
-Part 1 is the finished video (`out.mp4`). Parts 2 and 3 are written and ready to make.
+Part 1 is the finished video (`out_1080x1920.mp4`). Parts 2 and 3 are written and ready to make.
 
 | part | title | rule | status |
 |---|---|---|---|
-| 1 | **No One Leaves After Dark** | outside after dark, the ground swallows you | video made (`out.mp4`) |
+| 1 | **No One Leaves After Dark** | outside after dark, the ground swallows you | video made (`out_1080x1920.mp4`) |
 | 2 | **Everyone Has A Firefly** | everyone has a firefly; if yours goes dark, you sink | script ready |
 | 3 | **Never Answer The Ground** | if a voice talks under the ground, never answer it | script ready |
 

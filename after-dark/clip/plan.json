@@ -97,7 +97,7 @@
      "who": "ben",
      "do": "run",
      "to": [
-      -22,
+      -9,
       -2
      ],
      "at": "w1"
@@ -132,9 +132,9 @@
     {
      "at": "w5",
      "on": "ben",
-     "size": "wide",
-     "height": "high",
-     "az": 20,
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
      "follow": true
     }
    ],
@@ -482,7 +482,7 @@
     {
      "id": "ff7_0",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -1.04,
       4.08,
@@ -494,7 +494,7 @@
     {
      "id": "ff7_1",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -2.43,
       1.44,
@@ -506,7 +506,7 @@
     {
      "id": "ff7_2",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       2.48,
       2.59,
@@ -518,7 +518,7 @@
     {
      "id": "ff7_3",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -2.55,
       3.31,
@@ -530,7 +530,7 @@
     {
      "id": "ff7_4",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -2.06,
       -0.12,
@@ -542,7 +542,7 @@
     {
      "id": "ff7_5",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       2.21,
       1.67,
@@ -554,7 +554,7 @@
     {
      "id": "ff7_6",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       1.41,
       3.81,
@@ -566,7 +566,7 @@
     {
      "id": "ff7_7",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       1.12,
       4.42,
@@ -698,6 +698,37 @@
      "sfx": "ding"
     }
    ],
+   "frames": [
+    {
+     "name": "bell",
+     "pos": [
+      11,
+      -13,
+      0
+     ],
+     "size": [
+      6,
+      4,
+      12
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bell",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w1+0.3",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
    "do": [
     {
      "who": "leo",
@@ -806,14 +837,14 @@
     {
      "at": 0,
      "on": "prop:door",
-     "size": "medium",
+     "size": "wide",
      "height": "chest",
      "az": 0
     },
     {
      "at": "w2",
      "on": "prop:doors",
-     "size": "medium",
+     "size": "wide",
      "height": "chest",
      "az": 0
     }
@@ -868,7 +899,7 @@
     "leo": [
      -12,
      0,
-     -60
+     -114
     ]
    },
    "do": [
@@ -886,6 +917,16 @@
      "do": "face",
      "face": "angry",
      "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "follow": true
     }
    ],
    "life": [
@@ -1013,7 +1054,7 @@
      "scale": 3.0,
      "at": [
       0,
-      -30,
+      -20,
       0
      ],
      "z_keys": [
@@ -1022,7 +1063,7 @@
        -22
       ],
       [
-       "w8",
+       "w7",
        0
       ]
      ]
@@ -1049,36 +1090,18 @@
      "at": "w5"
     }
    ],
-   "frames": [
-    {
-     "name": "keeper",
-     "pos": [
-      0,
-      -30,
-      0
-     ],
-     "size": [
-      12,
-      8,
-      22
-     ]
-    }
-   ],
    "shots": [
     {
      "at": 0,
-     "on": [
-      "leo",
-      "mia"
-     ],
+     "on": "mia",
      "size": "medium",
-     "height": "ground",
-     "az": 10
+     "height": "chest",
+     "az": 0
     },
     {
-     "at": "w5",
-     "on": "prop:keeper",
-     "size": "wide",
+     "at": "w4",
+     "on": "leo",
+     "size": "medium",
      "height": "ground",
      "az": 0
     }
@@ -1203,7 +1226,7 @@
     {
      "at": "w6",
      "on": "prop:door",
-     "size": "medium",
+     "size": "wide",
      "height": "chest",
      "az": 0
     }
@@ -1251,10 +1274,7 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "leo",
-      "mia"
-     ],
+     "on": "leo",
      "size": "medium",
      "height": "chest",
      "az": 5,
@@ -1298,6 +1318,15 @@
      "at": "w6"
     }
    ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
    "life": [
     0,
     0
@@ -1321,7 +1350,7 @@
     {
      "id": "ff20_0",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       3.24,
       -3.18,
@@ -1333,7 +1362,7 @@
     {
      "id": "ff20_1",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -0.23,
       2.8,
@@ -1345,7 +1374,7 @@
     {
      "id": "ff20_2",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -2.62,
       -2.29,
@@ -1357,7 +1386,7 @@
     {
      "id": "ff20_3",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       2.56,
       0.94,
@@ -1369,7 +1398,7 @@
     {
      "id": "ff20_4",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       0.82,
       2.09,
@@ -1381,7 +1410,7 @@
     {
      "id": "ff20_5",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -3.4,
       0.67,
@@ -1393,7 +1422,7 @@
     {
      "id": "ff20_6",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       3.22,
       0.81,
@@ -1405,7 +1434,7 @@
     {
      "id": "ff20_7",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       1.43,
       2.65,
@@ -1417,7 +1446,7 @@
     {
      "id": "ff20_8",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       1.46,
       1.42,
@@ -1461,7 +1490,7 @@
     {
      "id": "ff21_0",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       5.7,
       -7.82,
@@ -1473,7 +1502,7 @@
     {
      "id": "ff21_1",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       5.32,
       -7.52,
@@ -1485,7 +1514,7 @@
     {
      "id": "ff21_2",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       4.27,
       -9.02,
@@ -1497,7 +1526,7 @@
     {
      "id": "ff21_3",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       4.57,
       -9.25,
@@ -1509,7 +1538,7 @@
     {
      "id": "ff21_4",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       5.05,
       -8.54,
@@ -1521,7 +1550,7 @@
     {
      "id": "ff21_5",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       5.89,
       -9.89,
@@ -1533,7 +1562,7 @@
     {
      "id": "ff21_6",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       4.44,
       -8.99,
@@ -1545,7 +1574,7 @@
     {
      "id": "ff21_7",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       5.87,
       -7.72,
@@ -1641,7 +1670,7 @@
     {
      "id": "sw0",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       17.27,
       -33.16,
@@ -1661,7 +1690,7 @@
     {
      "id": "sw1",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -13.55,
       -29.55,
@@ -1681,7 +1710,7 @@
     {
      "id": "sw2",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       9.24,
       -29.79,
@@ -1701,7 +1730,7 @@
     {
      "id": "sw3",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       12.46,
       -28.11,
@@ -1721,7 +1750,7 @@
     {
      "id": "sw4",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       11.43,
       -30.31,
@@ -1741,7 +1770,7 @@
     {
      "id": "sw5",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -1.14,
       -26.82,
@@ -1761,7 +1790,7 @@
     {
      "id": "sw6",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -14.14,
       -30.77,
@@ -1781,7 +1810,7 @@
     {
      "id": "sw7",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -20.29,
       -31.24,
@@ -1801,7 +1830,7 @@
     {
      "id": "sw8",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -9.31,
       -30.95,
@@ -1821,7 +1850,7 @@
     {
      "id": "sw9",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       12.49,
       -26.93,
@@ -1841,7 +1870,7 @@
     {
      "id": "sw10",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       4.08,
       -24.55,
@@ -1861,7 +1890,7 @@
     {
      "id": "sw11",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -20.97,
       -25.9,
@@ -1881,7 +1910,7 @@
     {
      "id": "sw12",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       1.7,
       -24.12,
@@ -1901,7 +1930,7 @@
     {
      "id": "sw13",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -13.49,
       -33.24,
@@ -1921,7 +1950,7 @@
     {
      "id": "sw14",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -12.5,
       -32.96,
@@ -1941,7 +1970,7 @@
     {
      "id": "sw15",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -10.87,
       -29.78,
@@ -1961,7 +1990,7 @@
     {
      "id": "sw16",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       13.81,
       -25.05,
@@ -1981,7 +2010,7 @@
     {
      "id": "sw17",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       6.14,
       -31.62,
@@ -2001,7 +2030,7 @@
     {
      "id": "sw18",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       2.2,
       -25.73,
@@ -2021,7 +2050,7 @@
     {
      "id": "sw19",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       14.76,
       -31.52,
@@ -2041,7 +2070,7 @@
     {
      "id": "sw20",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -11.66,
       -28.39,
@@ -2061,7 +2090,7 @@
     {
      "id": "sw21",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -5.4,
       -26.14,
@@ -2081,7 +2110,7 @@
     {
      "id": "sw22",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -14.38,
       -29.51,
@@ -2101,7 +2130,7 @@
     {
      "id": "sw23",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       8.32,
       -28.61,
@@ -2121,7 +2150,7 @@
     {
      "id": "sw24",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -18.2,
       -25.23,
@@ -2141,7 +2170,7 @@
     {
      "id": "sw25",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       4.62,
       -31.08,
@@ -2161,7 +2190,7 @@
     {
      "id": "sw26",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -6.98,
       -30.12,
@@ -2181,7 +2210,7 @@
     {
      "id": "sw27",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       -10.76,
       -31.22,
@@ -2201,7 +2230,7 @@
     {
      "id": "sw28",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       0.11,
       -32.9,
@@ -2221,7 +2250,7 @@
     {
      "id": "sw29",
      "style": "firefly",
-     "scale": 0.36,
+     "scale": 0.26,
      "at": [
       15.76,
       -31.41,
@@ -2269,20 +2298,21 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "leo",
-      "mia"
-     ],
-     "size": "wide",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "medium",
      "height": "chest",
      "az": 0
     },
     {
      "at": "w8",
-     "on": [
-      "leo",
-      "mia"
-     ],
+     "on": "leo",
      "size": "medium",
      "height": "chest",
      "az": 20
@@ -2318,7 +2348,7 @@
     {
      "id": "ff24_0",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -1.19,
       -3.93,
@@ -2330,7 +2360,7 @@
     {
      "id": "ff24_1",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       1.7,
       5.64,
@@ -2342,7 +2372,7 @@
     {
      "id": "ff24_2",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       2.89,
       5.04,
@@ -2354,7 +2384,7 @@
     {
      "id": "ff24_3",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -4.75,
       2.83,
@@ -2366,7 +2396,7 @@
     {
      "id": "ff24_4",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -5.14,
       0.45,
@@ -2378,7 +2408,7 @@
     {
      "id": "ff24_5",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -1.74,
       5.86,
@@ -2390,7 +2420,7 @@
     {
      "id": "ff24_6",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       2.5,
       -2.77,
@@ -2402,7 +2432,7 @@
     {
      "id": "ff24_7",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -4.53,
       -0.23,
@@ -2414,7 +2444,7 @@
     {
      "id": "ff24_8",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -2.07,
       5.68,
@@ -2426,7 +2456,7 @@
     {
      "id": "ff24_9",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -2.56,
       -3.34,
@@ -2438,7 +2468,7 @@
     {
      "id": "ff24_10",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       2.93,
       -2.56,
@@ -2450,7 +2480,7 @@
     {
      "id": "ff24_11",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       3.99,
       3.66,
@@ -2462,7 +2492,7 @@
     {
      "id": "ff24_12",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -4.9,
       1.63,
@@ -2474,7 +2504,7 @@
     {
      "id": "ff24_13",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -5.19,
       0.82,
@@ -2486,7 +2516,7 @@
     {
      "id": "ff24_14",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       0.23,
       5.9,
@@ -2498,7 +2528,7 @@
     {
      "id": "ff24_15",
      "style": "firefly",
-     "scale": 0.38,
+     "scale": 0.26,
      "at": [
       -2.8,
       -2.79,
@@ -2538,7 +2568,14 @@
    "text": "The Night Keeper screamed and sank back into the forest.",
    "set": "forest_village",
    "look": "night",
-   "place": {},
+   "place": {
+    "leo": [
+     0,
+     2,
+     0,
+     1.6
+    ]
+   },
    "turkeys": [
     {
      "id": "nk",
@@ -2546,7 +2583,7 @@
      "scale": 3.0,
      "at": [
       0,
-      -28,
+      -20,
       0
      ],
      "z_keys": [
@@ -2559,33 +2596,145 @@
        -24
       ]
      ]
-    }
-   ],
-   "frames": [
+    },
     {
-     "name": "keeper",
-     "pos": [
-      0,
-      -28,
-      0
+     "id": "ff25_0",
+     "style": "firefly",
+     "scale": 0.26,
+     "at": [
+      -2.25,
+      4.19,
+      303.6408260876072
      ],
-     "size": [
-      12,
-      8,
-      22
-     ]
+     "z": 1.75,
+     "hover": 0.35
+    },
+    {
+     "id": "ff25_1",
+     "style": "firefly",
+     "scale": 0.26,
+     "at": [
+      2.01,
+      -0.1,
+      15.261165416952274
+     ],
+     "z": 4.34,
+     "hover": 0.35
+    },
+    {
+     "id": "ff25_2",
+     "style": "firefly",
+     "scale": 0.26,
+     "at": [
+      -0.09,
+      4.64,
+      152.66885634224252
+     ],
+     "z": 3.06,
+     "hover": 0.35
+    },
+    {
+     "id": "ff25_3",
+     "style": "firefly",
+     "scale": 0.26,
+     "at": [
+      2.09,
+      4.08,
+      299.60658841556744
+     ],
+     "z": 2.79,
+     "hover": 0.35
+    },
+    {
+     "id": "ff25_4",
+     "style": "firefly",
+     "scale": 0.26,
+     "at": [
+      0.8,
+      -0.79,
+      296.9325084290646
+     ],
+     "z": 1.63,
+     "hover": 0.35
+    },
+    {
+     "id": "ff25_5",
+     "style": "firefly",
+     "scale": 0.26,
+     "at": [
+      -1.75,
+      4.15,
+      37.434287354292756
+     ],
+     "z": 4.41,
+     "hover": 0.35
+    },
+    {
+     "id": "ff25_6",
+     "style": "firefly",
+     "scale": 0.26,
+     "at": [
+      -1.63,
+      0.13,
+      209.79941553075787
+     ],
+     "z": 2.45,
+     "hover": 0.35
+    },
+    {
+     "id": "ff25_7",
+     "style": "firefly",
+     "scale": 0.26,
+     "at": [
+      0.94,
+      4.35,
+      165.86766620043542
+     ],
+     "z": 1.25,
+     "hover": 0.35
+    },
+    {
+     "id": "ff25_8",
+     "style": "firefly",
+     "scale": 0.26,
+     "at": [
+      -2.59,
+      0.91,
+      45.74877010715687
+     ],
+     "z": 4.06,
+     "hover": 0.35
+    },
+    {
+     "id": "ff25_9",
+     "style": "firefly",
+     "scale": 0.26,
+     "at": [
+      2.46,
+      2.64,
+      294.1841740122867
+     ],
+     "z": 1.77,
+     "hover": 0.35
     }
    ],
    "shots": [
     {
      "at": 0,
-     "on": "prop:keeper",
-     "size": "wide",
+     "on": "leo",
+     "size": "medium",
      "height": "ground",
      "az": 0
     }
    ],
-   "do": [],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
    "life": [
     0,
     0
@@ -2646,6 +2795,22 @@
      "do": "face",
      "face": "joy",
      "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
     }
    ],
    "life": [
