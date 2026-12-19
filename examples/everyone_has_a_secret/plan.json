@@ -1,0 +1,1771 @@
+{
+ "cast": {
+  "leo": "red",
+  "nora": "nora",
+  "mom": "mom",
+  "dad": "dad",
+  "lunchlady": "lunchlady",
+  "mayor": "mayor",
+  "jax": "jax",
+  "zoe": "zoe",
+  "ben": "ben"
+ },
+ "beats": [
+  {
+   "text": "In this town, if anyone says your secret out loud, you sink.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -9,
+     1.0,
+     -90
+    ],
+    "zoe": [
+     5,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "at": "w0",
+     "to": [
+      -1,
+      1.0
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -1,
+      1.0
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "at": "w10",
+     "to": 6.5,
+     "slam": true,
+     "dur": 0.4
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w11"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    },
+    {
+     "on": "jax",
+     "at": "w8",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "kick": "w10+0.05"
+    },
+    {
+     "on": "zoe",
+     "at": "w11",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My dad's secret was eating cookies at midnight.",
+   "set": "dining_room",
+   "look": "room",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie",
+     "until": "w7+0.4"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w2",
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "dad",
+      "prop:cookie jar"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Mom said it at dinner.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     2.5,
+     0.5,
+     -30
+    ],
+    "mom": [
+     -3,
+     1.0,
+     40
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w0",
+     "xy": [
+      2.5,
+      0.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w1",
+     "face": "smug"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He sank right through the floor.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     2.5,
+     0.5,
+     -30
+    ],
+    "mom": [
+     -3,
+     1.0,
+     40
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "dad",
+     "do": "sink",
+     "at": "w1",
+     "to": 6.5,
+     "slam": true,
+     "dur": 0.45
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w1+0.05"
+    },
+    {
+     "on": "mom",
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "The lunch lady's secret?",
+   "set": "cafeteria",
+   "place": {
+    "lunchlady": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunchlady",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "lunchlady",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "She licks every pizza slice.",
+   "set": "cafeteria",
+   "place": {
+    "lunchlady": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunchlady",
+     "do": "eat",
+     "at": "w1",
+     "item": "pizza_slice",
+     "until": "w4+0.4"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "at": "w1",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Down she went, tray and all.",
+   "set": "cafeteria",
+   "place": {
+    "lunchlady": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunchlady",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "lunchlady",
+     "do": "sink",
+     "at": "w0+0.1",
+     "to": 7.0,
+     "slam": true,
+     "dur": 0.5
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "lunchlady",
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "world_az": true,
+     "kick": "w0+0.15"
+    }
+   ]
+  },
+  {
+   "text": "So everybody here keeps their mouth shut.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     -4,
+     0.5,
+     20
+    ],
+    "ben": [
+     0,
+     1.0,
+     0
+    ],
+    "jax": [
+     4,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w1",
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w5",
+     "pose": "cover",
+     "face": "blank"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Except me.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w0"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "I'm the worst secret keeper in town.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "shrug",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    3,
+    0
+   ]
+  },
+  {
+   "text": "My best friend Nora told me hers once.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -1.8,
+     1.0,
+     50
+    ],
+    "nora": [
+     1.8,
+     1.0,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w3",
+     "turn": 15
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "I almost blurted it out at lunch.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2,
+     1.0,
+     30
+    ],
+    "nora": [
+     2.5,
+     1.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "talk"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hands_on_face",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "nora"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But there's one weird rule nobody uses.",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "think"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "If you say your own secret first, it stops counting.",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w0",
+     "xy": [
+      0,
+      8
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "happy"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w8",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It's just too embarrassing to try.",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_face",
+     "face": "blushing"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then the mayor found a list of every secret in town.",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": "w3",
+     "item": "map_paper"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w5",
+     "face": "evil"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "He grabbed a microphone and started reading.",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.7,
+      0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": "w1",
+     "item": "map_paper"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w5",
+     "face": "evil"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "mayor",
+      "prop:microphone"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "mayor",
+     "at": "w5",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Kids sank one by one.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -6,
+     1.5,
+     15
+    ],
+    "zoe": [
+     0,
+     1.0,
+     0
+    ],
+    "ben": [
+     6,
+     1.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "at": "w1",
+     "to": 6.5,
+     "slam": true
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w1",
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "at": "w2+0.1",
+     "to": 6.5,
+     "slam": true
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "at": "w4",
+     "to": 6.5,
+     "slam": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Then he read my mom's secret.",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     -3,
+     0.5,
+     40
+    ],
+    "mom": [
+     3,
+     1.0,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -1.3,
+      0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "mayor",
+      "mom"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "mom",
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She sank to her knees.",
+   "set": "school_front",
+   "place": {
+    "mom": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "sink",
+     "at": "w1",
+     "to": 1.7,
+     "slam": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Then to her neck.",
+   "set": "school_front",
+   "place": {
+    "mom": [
+     0,
+     1.0,
+     0,
+     1.7
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "mom",
+     "do": "sink",
+     "at": "w1",
+     "to": 4.0,
+     "slam": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "I had to stop him.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -9,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1,
+      1.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "That's when I realized something.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The mayor read hundreds of secrets, but he never read his own.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     3,
+     1.0,
+     -45
+    ],
+    "mayor": [
+     -3,
+     0.5,
+     40
+    ]
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -1.3,
+      0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      -3,
+      0.5
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "sus"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mayor"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "at": "w6",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I took a deep breath.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "I said my own secret first.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.7,
+      0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "talk"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I still sleep with a night light.",
+   "set": "bedroom",
+   "look": "room",
+   "place": {
+    "leo": [
+     -5.9,
+     -3.0,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "night light",
+     "pos": [
+      -4.4,
+      -0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "wide",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:night light",
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Everyone laughed, but I didn't sink.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ],
+    "nora": [
+     -5,
+     1.0,
+     25
+    ],
+    "jax": [
+     5,
+     1.0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w0",
+     "face": "blushing"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hips",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "not_shown": {
+    "sink": "the line says I did NOT sink"
+   },
+   "shots": [
+    {
+     "on": [
+      "nora",
+      "leo",
+      "jax"
+     ],
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then I grabbed the list and read the very last line.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w2",
+     "item": "map_paper"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "The mayor is scared of pigeons.",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "p1",
+     "at": [
+      3.5,
+      2.0,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "show": "w4",
+     "walk": [
+      [
+       "w5",
+       1.8,
+       2.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w1",
+     "face": "worried"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_head",
+     "face": "scream"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "He sank so fast, only his hat was left.",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mayor",
+     "do": "sink",
+     "at": "w1",
+     "to": 5.4,
+     "slam": true,
+     "dur": 0.3
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w1+0.05"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5
+     },
+     "at": "w2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom popped right back out of the floor.",
+   "set": "school_front",
+   "place": {
+    "mom": [
+     0,
+     1.0,
+     0,
+     4.0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "pop",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "pose_at": "w1+0.6"
+    }
+   ]
+  },
+  {
+   "text": "Dad too, still holding a cookie.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0,
+     6.5
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "pop",
+     "at": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "dad",
+      "prop:cookie jar"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "pose_at": "w1"
+    }
+   ]
+  },
+  {
+   "text": "Now nobody in this town has secrets.",
+   "set": "school_front",
+   "place": {
+    "mom": [
+     -5,
+     1.0,
+     20
+    ],
+    "leo": [
+     0,
+     1.5,
+     0
+    ],
+    "dad": [
+     5,
+     1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "mom",
+      "leo",
+      "dad"
+     ],
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Except Nora.",
+   "set": "school_front",
+   "place": {
+    "nora": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w1",
+     "pose": "arms_crossed",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "I still haven't told hers.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -2,
+     1.0,
+     40
+    ],
+    "nora": [
+     2,
+     1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w2",
+     "face": "sus"
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w3",
+     "turn": 20
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "nora"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  }
+ ],
+ "belly": false
+}
