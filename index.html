@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grey Luck</title>
+<meta name="claude:search" content="Grey Luck is a small browser game about a stick-figure kid in a greyscale town where everyone summons weapons by luck. You summon gear with sparks, see rarity reveals in grey, green, blue and purple, fuse five junk items at the Forge into a better one, and fight three bosses. It looks like a monochrome animated story reel with big bold captions and neon rarity colours, similar to gacha or loot-box games.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d9d9d9,#111);--ink:light-dark(#111,#eee);--panel:light-dark(#f2f2f2,#1b1b1b);--line:light-dark(#bbb,#333);
+--grey:#a9a9a9;--green:#3dff8a;--blue:#4aa8ff;--purple:#b45cff;--gold:#ffc83d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.cap,.big{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.05}
+main{max-width:1100px;margin:0 auto;padding:16px;display:grid;gap:20px;grid-template-columns:minmax(0,420px) minmax(0,1fr);align-items:start}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}}
+header{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px}
+header h1{font-size:44px;margin:0}
+header p{margin:0;opacity:.75}
+#stage{position:relative;aspect-ratio:9/14;width:100%;border-radius:18px;overflow:hidden;background:linear-gradient(#f4f4f4,#bdbdbd);color:#111;box-shadow:0 10px 30px #0004;user-select:none}
+#stage.dark{background:linear-gradient(#3a3a3a,#0e0e0e);color:#eee}
+#scene{position:absolute;inset:0;width:100%;height:100%}
+.hud{position:absolute;top:12px;left:14px;right:14px;display:flex;justify-content:space-between;font-family:Anton,sans-serif;font-size:20px;z-index:3}
+.cap{position:absolute;left:0;right:0;bottom:16%;text-align:center;font-size:clamp(26px,8.5vw,40px);color:#fff;-webkit-text-stroke:2px #000;paint-order:stroke fill;text-shadow:0 3px 0 #000;padding:0 12px;z-index:4;pointer-events:none}
+.cap b{font-weight:400}
+#flash{position:absolute;inset:0;z-index:5;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;color:#fff;cursor:pointer}
+#flash .big{font-size:68px;-webkit-text-stroke:2px #000;paint-order:stroke fill}
+#flash .odds{font-family:Anton,sans-serif;font-size:28px;-webkit-text-stroke:1.5px #000;paint-order:stroke fill}
+#flash .nm{font-weight:800;font-size:20px;background:#000c;padding:4px 12px;border-radius:99px}
+#flash svg{width:140px;height:140px;filter:drop-shadow(0 0 18px currentColor)}
+#flash small{opacity:.8}
+.bars{position:absolute;top:44px;left:14px;right:14px;display:grid;gap:6px;z-index:3;font-family:Anton,sans-serif;font-size:15px}
+.bar{display:grid;grid-template-columns:7em 1fr;align-items:center;gap:8px}
+.bar i{display:block;height:8px;background:#0003;border-radius:9px;overflow:hidden}
+.bar i u{display:block;height:100%;background:currentColor;transition:width .3s}
+.btns{position:absolute;bottom:14px;left:14px;right:14px;display:flex;gap:8px;z-index:6}
+button{font:800 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:2px solid #000;background:#fff;color:#000;cursor:pointer}
+button:hover:not(:disabled){transform:translateY(-1px)}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+button.go{background:#000;color:#fff;border-color:#000}
+.btns button{flex:1}
+#stage.dark button.go{background:#d23b3b;color:#fff}
+section{background:var(--panel);border-radius:16px;padding:16px;border:1px solid var(--line)}
+section h2{font-size:28px;margin:0 0 6px}
+.side{display:grid;gap:16px}
+.odds-row{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{font:800 13px Inter,sans-serif;padding:4px 10px;border-radius:99px;background:#000;color:var(--c)}
+.inv{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:10px}
+.item{display:flex;align-items:center;gap:8px;padding:8px;border-radius:12px;border:2px solid var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);cursor:pointer;text-align:left;font:600 14px Inter,sans-serif;color:var(--ink)}
+.item.eq{box-shadow:0 0 0 3px var(--ink) inset}
+.item svg{width:32px;height:32px;flex:none;color:var(--c);filter:drop-shadow(0 0 1px #000)}
+.item small{display:block;opacity:.7;font-weight:400}
+.forge{display:grid;gap:8px}
+.frow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.frow .lbl{flex:1;font-weight:600}
+.dots{display:flex;gap:3px}
+.dots span{width:12px;height:12px;border-radius:3px;border:2px solid var(--c)}
+.dots span.on{background:var(--c)}
+#log{max-height:180px;overflow:auto;font-size:14px;margin:0;padding-left:18px}
+#log li{margin:2px 0}
+.muted{opacity:.7;font-size:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@keyframes shake{0%,100%{transform:none}25%{transform:translate(-6px,2px)}75%{transform:translate(6px,-2px)}}
+.shake{animation:shake .25s 2}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+#flash.show{display:flex;animation:pop .35s}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Grey Luck</h1>
+  <p>Everyone in town gets summons. You got junk. So you built something better.</p>
+</header>
+
+<div>
+  <div id="stage" aria-live="polite">
+    <svg id="scene" viewBox="0 0 360 560" aria-hidden="true"></svg>
+    <div class="hud"><span id="hDay">DAY 1</span><span id="hSpark">SPARKS ◆◆◆</span></div>
+    <div class="bars" id="bars"></div>
+    <div class="cap" id="cap"></div>
+    <div id="flash" role="dialog" aria-label="Summon result"></div>
+    <div class="btns" id="btns"></div>
+  </div>
+</div>
+
+<div class="side">
+  <section>
+    <h2>Summon</h2>
+    <p class="muted">One spark, one summon. Every 10 summons without colour, the next is at least Green. Gold can't be summoned. Only forged.</p>
+    <div class="odds-row" id="oddsRow"></div>
+  </section>
+  <section>
+    <h2>The Forge</h2>
+    <p class="muted">Melt five items of one colour into one item of the next colour. Your equipped item is never melted.</p>
+    <div class="forge" id="forge"></div>
+  </section>
+  <section>
+    <h2>Your stuff</h2>
+    <p class="muted" id="power"></p>
+    <div class="inv" id="inv"></div>
+  </section>
+  <section>
+    <h2>Story so far</h2>
+    <ol id="log"></ol>
+    <p><button id="reset">Start over</button></p>
+  </section>
+</div>
+</main>
+
+<script>
+{
+const TIERS=[
+  {k:'grey',n:'Grey',c:'var(--grey)',hex:'#a9a9a9',w:85,odds:'85 IN 100'},
+  {k:'green',n:'Green',c:'var(--green)',hex:'#3dff8a',w:12,odds:'1 IN 8'},
+  {k:'blue',n:'Blue',c:'var(--blue)',hex:'#4aa8ff',w:2.5,odds:'1 IN 40'},
+  {k:'purple',n:'Purple',c:'var(--purple)',hex:'#b45cff',w:.5,odds:'1 IN 200'},
+  {k:'gold',n:'Gold',c:'var(--gold)',hex:'#ffc83d',w:0,odds:'FORGED ONLY'}
+];
+const ITEMS=[
+  {id:'spoon',n:'Soup Spoon',t:0,p:1,g:'spoon'},
+  {id:'fork',n:'Bent Fork',t:0,p:2,g:'fork'},
+  {id:'nail',n:'Rusty Nail',t:0,p:2,g:'nail'},
+  {id:'ladle',n:'Ladle',t:0,p:3,g:'spoon'},
+  {id:'broom',n:'Broom Handle',t:0,p:3,g:'staff'},
+  {id:'shiv',n:'Glass Shiv',t:1,p:6,g:'blade'},
+  {id:'hatchet',n:'Hatchet',t:1,p:7,g:'axe'},
+  {id:'hook',n:'Fish Hook',t:1,p:6,g:'nail'},
+  {id:'sabre',n:'Frost Sabre',t:2,p:14,g:'blade'},
+  {id:'spear',n:'Tide Spear',t:2,p:15,g:'staff'},
+  {id:'glaive',n:'Void Glaive',t:3,p:30,g:'axe'},
+  {id:'scythe',n:'Hush Scythe',t:3,p:32,g:'axe'},
+  {id:'sun',n:'Sunbreaker',t:4,p:70,g:'blade'}
+];
+const BY=Object.fromEntries(ITEMS.map(i=>[i.id,i]));
+const BOSSES=[
+  {n:'THE ROOKERY',hp:60,atk:4,draw:'crow',line:'A thousand crows in one coat.'},
+  {n:'MIRE ELK',hp:200,atk:9,draw:'elk',line:'It walks out of the swamp every Thursday.'},
+  {n:'LANTERN KING',hp:520,atk:16,draw:'king',line:'He keeps the town\'s luck in a jar.'}
+];
+const GLYPH={
+  spoon:'<ellipse cx="32" cy="16" rx="9" ry="12"/><rect x="29.5" y="26" width="5" height="34" rx="2"/>',
+  fork:'<rect x="29.5" y="26" width="5" height="34" rx="2"/><path d="M22 4v18q0 6 10 6t10-6V4h-3v14h-3V4h-3v14h-2V4h-3v14h-3V4z"/>',
+  nail:'<rect x="22" y="6" width="20" height="5" rx="2"/><path d="M29 11h6v40l-3 10-3-10z"/>',
+  staff:'<rect x="29" y="2" width="6" height="60" rx="3" transform="rotate(20 32 32)"/>',
+  blade:'<path d="M32 2l7 10v30h-14V12z"/><rect x="20" y="42" width="24" height="5" rx="2"/><rect x="29" y="47" width="6" height="15" rx="2"/>',
+  axe:'<rect x="29" y="6" width="6" height="56" rx="3"/><path d="M35 8q22 4 20 22-10-6-20-4z"/>'
+};
+const icon=(g,col)=>`<svg viewBox="0 0 64 64" fill="currentColor" style="color:${col}">${GLYPH[g]}</svg>`;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+
+const fresh=()=>({day:1,sparks:3,inv:{spoon:1},eq:'spoon',boss:0,pity:0,mode:'intro',introStep:0,fight:null,log:['Age 12. Summoning day. I got a soup spoon.'],won:false});
+let S;
+
+/* ---------- audio ---------- */
+let ac;
+function beep(f,d=.12,type='square',v=.05){try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.value=v;g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+d);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+d)}catch(e){}}
+
+/* ---------- drawing ---------- */
+function hero(x,y,s=1,weapon,glow){
+  const it=BY[weapon],col=it?TIERS[it.t].hex:'#888';
+  return `<g transform="translate(${x} ${y}) scale(${s})">
+   <g stroke="#000" stroke-width="7" stroke-linecap="round" fill="none">
+    <line x1="0" y1="-60" x2="0" y2="20"/><line x1="0" y1="20" x2="-18" y2="80"/><line x1="0" y1="20" x2="18" y2="80"/>
+    <line x1="0" y1="-45" x2="-26" y2="0"/><line x1="0" y1="-45" x2="28" y2="-20"/></g>
+   <path d="M-14 -58q14 10 28 0l4 14q-18 8-32 0z" fill="#d23b3b" stroke="#000" stroke-width="3"/>
+   <path d="M8 -52l22 26-6 4-20-22z" fill="#d23b3b" stroke="#000" stroke-width="3"/>
+   <circle cx="0" cy="-92" r="30" fill="#000"/>
+   <path d="M-6 -122q-6-16 6-20q-2 10 8 18z" fill="#000"/>
+   <ellipse cx="-11" cy="-92" rx="8" ry="11" fill="#fff"/><ellipse cx="11" cy="-92" rx="8" ry="11" fill="#fff"/>
+   <g transform="translate(28 -20) rotate(-35) translate(-16 -56) scale(.5)" fill="${col}" stroke="#000" stroke-width="3" ${glow?`style="filter:drop-shadow(0 0 8px ${col})"`:''}>${it?GLYPH[it.g]:''}</g>
+  </g>`;
+}
+function town(){
+  let h='<rect width="360" height="560" fill="none"/>';
+  const roofs=[[0,250,90],[80,230,110],[200,245,90],[280,220,100]];
+  h+=roofs.map(([x,y,w])=>`<path d="M${x} ${y+40}l${w/2} -40 ${w/2} 40v200h-${w}z" fill="#000" opacity=".18"/><rect x="${x+w/2-8}" y="${y+70}" width="16" height="22" fill="#fff" opacity=".5"/>`).join('');
+  h+='<rect y="430" width="360" height="130" fill="#000" opacity=".12"/>';
+  for(let i=0;i<12;i++)h+=`<path d="M${i*32} 70l16 18 16-18z" fill="#000" opacity=".25"/>`;
+  return h+'<line x1="0" y1="70" x2="360" y2="70" stroke="#000" opacity=".3" stroke-width="2"/>';
+}
+function woods(){
+  let h='';
+  for(let i=0;i<9;i++){const x=i*44+(i%2)*10,w=10+(i%3)*6;h+=`<rect x="${x}" y="40" width="${w}" height="420" fill="#fff" opacity="${.08+(i%3)*.05}"/>`}
+  h+='<circle cx="270" cy="150" r="46" fill="#fff" opacity=".18"/><rect y="430" width="360" height="130" fill="#000" opacity=".4"/>';
+  return h;
+}
+function boss(kind,hurt){
+  const f=hurt?'#fff':'#000',st=`fill="${f}" stroke="#000" stroke-width="3"`;
+  if(kind==='crow')return `<g transform="translate(250 250)">
+    <path d="M-60 120q-10-120 40-160q50 20 60 160z" ${st}/>
+    ${[-40,-10,20].map((x,i)=>`<g transform="translate(${x} ${-30+i*30})"><circle r="16" ${st}/><path d="M12 -2l22 6-22 6z" fill="#999"/><circle cx="4" cy="-4" r="4" fill="#fff"/></g>`).join('')}
+    <path d="M-60 40q-40 10-50 50 30-10 50-10z" ${st}/><path d="M40 40q40 10 50 50-30-10-50-10z" ${st}/></g>`;
+  if(kind==='elk')return `<g transform="translate(250 230)">
+    <path d="M-40 -60l-30-60m30 60l-10-70m10 70l20-50M30 -60l30-60m-30 60l10-70m-10 70l-20-50" stroke="${f}" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M-35 -60h70l-12 70h-46z" ${st}/><circle cx="-14" cy="-30" r="6" fill="#bbb"/><circle cx="14" cy="-30" r="6" fill="#bbb"/>
+    <path d="M-50 20q50-30 100 0l10 120h-120z" ${st}/>
+    ${[-40,-15,15,40].map(x=>`<line x1="${x}" y1="130" x2="${x}" y2="210" stroke="${f}" stroke-width="9"/>`).join('')}</g>`;
+  return `<g transform="translate(250 200)">
+    <path d="M-30 -60l10-30 10 20 10-30 10 30 10-20 10 30z" fill="#ffc83d" stroke="#000" stroke-width="3"/>
+    <circle cy="-30" r="34" ${st}/><circle cx="-12" cy="-32" r="6" fill="#ffc83d"/><circle cx="12" cy="-32" r="6" fill="#ffc83d"/>
+    <path d="M-50 10h100l20 230h-140z" ${st}/>
+    <line x1="60" y1="20" x2="90" y2="120" stroke="${f}" stroke-width="6"/>
+    <rect x="72" y="120" width="36" height="46" rx="8" fill="#ffc83d" opacity=".85" stroke="#000" stroke-width="3"/></g>`;
+}
+
+/* ---------- render ---------- */
+const power=()=>BY[S.eq].p;
+function cap(html){$('cap').innerHTML=html}
+function tierWord(t){return `<b style="color:${TIERS[t].hex}">${TIERS[t].n.toUpperCase()}</b>`}
+
+const INTRO=[
+  'EVERYONE IN TOWN GETS <b style="color:#3dff8a">SUMMONS</b>',
+  'RICH KIDS GET A <b style="color:#b45cff">THOUSAND</b>',
+  'I GOT <b style="color:#a9a9a9">ONE</b>. A SPOON.',
+  'SO I STOPPED WAITING ON <b style="color:#ffc83d">LUCK</b>'
+];
+
+function render(){
+  const st=$('stage'),sc=$('scene');
+  $('hDay').textContent='DAY '+S.day;
+  $('hSpark').textContent='SPARKS '+(S.sparks?'◆'.repeat(Math.min(S.sparks,8))+(S.sparks>8?'+'+(S.sparks-8):''):'—');
+  const B=BOSSES[Math.min(S.boss,2)];
+  let btns='';$('bars').innerHTML='';
+  if(S.mode==='intro'){
+    st.classList.remove('dark');
+    sc.innerHTML=town()+hero(180,400,1.15,'spoon');
+    cap(INTRO[S.introStep]);
+    btns=`<button class="go" data-a="next">${S.introStep<INTRO.length-1?'Next':'Begin'}</button>`;
+  }else if(S.mode==='town'){
+    st.classList.remove('dark');
+    sc.innerHTML=town()+hero(120,400,1.1,S.eq,true);
+    cap(S.won?'THE TOWN <b style="color:#ffc83d">BELIEVES</b> NOW':`NEXT: <b>${B.n}</b>`);
+    btns=`<button class="go" data-a="summon" ${S.sparks?'':'disabled'}>Summon ◆</button>
+      <button data-a="hunt" ${S.won?'disabled':''}>Hunt</button><button data-a="sleep">Sleep</button>`;
+  }else if(S.mode==='fight'){
+    st.classList.add('dark');
+    const F=S.fight;
+    sc.innerHTML=woods()+boss(B.draw,F.hurt)+hero(90,420,.95,S.eq,true);
+    $('bars').innerHTML=[['YOU',F.hp,40,'#d23b3b'],[B.n,F.bhp,B.hp,'#fff']].map(([n,v,m,c])=>
+      `<div class="bar" style="color:${c}"><span>${esc(n)}</span><i><u style="width:${Math.max(0,v/m*100)}%"></u></i></div>`).join('');
+    cap(F.msg||B.line.toUpperCase());
+    btns=`<button class="go" data-a="hit">Strike</button><button data-a="spark" ${S.sparks?'':'disabled'}>Spark strike ◆</button><button data-a="flee">Run</button>`;
+  }
+  $('btns').innerHTML=btns;
+
+  $('oddsRow').innerHTML=TIERS.map(t=>`<span class="chip" style="--c:${t.hex}">${t.n} · ${t.odds}</span>`).join('')+
+    `<span class="chip" style="--c:#fff">Pity ${S.pity}/10</span>`;
+  // forge
+  $('forge').innerHTML=TIERS.slice(0,4).map((t,i)=>{
+    const n=countTier(i,true);
+    return `<div class="frow" style="--c:${t.hex}"><span class="lbl">${t.n} → ${TIERS[i+1].n}</span>
+      <span class="dots">${[0,1,2,3,4].map(k=>`<span class="${k<n?'on':''}"></span>`).join('')}</span>
+      <button data-f="${i}" ${n>=5?'':'disabled'}>Forge</button></div>`}).join('');
+  // inventory
+  const ids=Object.keys(S.inv).filter(k=>S.inv[k]>0).sort((a,b)=>BY[b].p-BY[a].p);
+  $('inv').innerHTML=ids.map(id=>{const it=BY[id],t=TIERS[it.t];
+    return `<button class="item ${id===S.eq?'eq':''}" style="--c:${t.hex}" data-eq="${id}" title="Equip">${icon(it.g,t.hex)}<span>${esc(it.n)} ×${S.inv[id]}<small>${t.n} · power ${it.p}${id===S.eq?' · equipped':''}</small></span></button>`}).join('');
+  $('power').textContent=`Equipped: ${BY[S.eq].n}, power ${power()}. Tap an item to equip it.`;
+  $('log').innerHTML=S.log.slice(-30).map(l=>`<li>${esc(l)}</li>`).join('');
+  $('log').scrollTop=1e6;
+  save();
+}
+function countTier(t,excludeEq){let n=0;for(const[k,v]of Object.entries(S.inv))if(BY[k].t===t)n+=v-(excludeEq&&k===S.eq?1:0);return n}
+function add(id){S.inv[id]=(S.inv[id]||0)+1}
+function log(s){S.log.push(`Day ${S.day}: ${s}`)}
+
+/* ---------- actions ---------- */
+function roll(){
+  let t;
+  if(S.pity>=9){t=1+(Math.random()<.2?1:0)}
+  else{let r=Math.random()*100,acc=0;t=0;for(let i=0;i<4;i++){acc+=TIERS[i].w;if(r<acc){t=i;break}}}
+  S.pity=t>0?0:S.pity+1;
+  const pool=ITEMS.filter(i=>i.t===t);return pool[Math.floor(Math.random()*pool.length)];
+}
+function reveal(it,forged){
+  const t=TIERS[it.t],f=$('flash');
+  f.style.background=`radial-gradient(circle,${t.hex}cc,#000e 75%)`;
+  f.innerHTML=`<div class="big" style="color:${t.hex}">${t.n.toUpperCase()}</div><div class="odds">${forged?'FORGED':t.odds}</div>${icon(it.g,t.hex)}<div class="nm">${esc(it.n)} · power ${it.p}</div><small>Tap to continue</small>`;
+  f.classList.add('show');f.style.display='flex';
+  [0,1,2,3,4].slice(0,it.t+2).forEach((k,i)=>setTimeout(()=>beep(300+i*120+it.t*80,.15,'triangle'),i*90));
+  const better=it.p>power();
+  if(better)S.eq=it.id;
+  f.onclick=()=>{f.classList.remove('show');f.style.display='none';render()};
+}
+const act={
+  next(){if(S.introStep<INTRO.length-1)S.introStep++;else S.mode='town';},
+  summon(){if(!S.sparks)return;S.sparks--;const it=roll();add(it.id);log(`Summoned ${TIERS[it.t].n}: ${it.n}.`);reveal(it);},
+  sleep(){S.day++;S.sparks+=3;log('Slept. Woke with three sparks.');beep(180,.3,'sine')},
+  hunt(){S.mode='fight';S.fight={hp:40,bhp:BOSSES[S.boss].hp,msg:'',hurt:false};beep(110,.4,'sawtooth')},
+  hit(){strike(1)},
+  spark(){if(!S.sparks)return;S.sparks--;strike(2.5)},
+  flee(){S.mode='town';S.day++;S.sparks+=3;log(`Ran from ${BOSSES[S.boss].n}. Lived to forge another day.`)}
+};
+function strike(mult){
+  const F=S.fight,B=BOSSES[S.boss];
+  const dmg=Math.max(1,Math.round(power()*mult*(.8+Math.random()*.4)));
+  F.bhp-=dmg;F.hurt=true;beep(mult>1?660:440,.08);
+  const st=$('stage');st.classList.remove('shake');void st.offsetWidth;st.classList.add('shake');
+  if(F.bhp<=0){
+    log(`Beat ${B.n} with a ${BY[S.eq].n}. +5 sparks.`);S.sparks+=5;S.boss++;S.mode='town';S.day++;
+    if(S.boss>=BOSSES.length){S.won=true;S.boss=BOSSES.length-1;log('The Lantern King is down. The jar of luck broke open over the town.')}
+    beep(880,.4,'triangle');return;
+  }
+  const bd=Math.round(B.atk*(.7+Math.random()*.6));F.hp-=bd;
+  F.msg=`<b style="color:${mult>1?'#ffc83d':'#fff'}">-${dmg}</b> &nbsp; YOU TAKE <b style="color:#ff5a5a">${bd}</b>`;
+  setTimeout(()=>{F.hurt=false;render()},140);
+  if(F.hp<=0){log(`${B.n} knocked me flat. Woke up at home.`);S.mode='town';S.day++;S.sparks+=3;}
+}
+function forge(t){
+  let need=5;const ids=Object.keys(S.inv).filter(k=>BY[k].t===t).sort((a,b)=>BY[a].p-BY[b].p);
+  for(const k of ids){let can=S.inv[k]-(k===S.eq?1:0);while(can>0&&need>0){S.inv[k]--;can--;need--}if(!S.inv[k])delete S.inv[k]}
+  const pool=ITEMS.filter(i=>i.t===t+1),it=pool[Math.floor(Math.random()*pool.length)];
+  add(it.id);log(`Forged five ${TIERS[t].n} into ${TIERS[t+1].n}: ${it.n}.`);reveal(it,true);
+}
+
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-a]'),f=e.target.closest('[data-f]'),q=e.target.closest('[data-eq]');
+  if(a&&!a.disabled){act[a.dataset.a]();if($('flash').style.display!=='flex')render();}
+  else if(f&&!f.disabled)forge(+f.dataset.f);
+  else if(q){S.eq=q.dataset.eq;render()}
+});
+$('reset').onclick=()=>{S=fresh();render()};
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&$('flash').style.display==='flex'){$('flash').click()}});
+
+function save(){try{localStorage.setItem('greyluck',JSON.stringify(S))}catch(e){}}
+function start(d){
+  S=d&&d.inv?d:null;
+  if(!S){try{S=JSON.parse(localStorage.getItem('greyluck'))}catch(e){}}
+  if(!S||!S.inv||!BY[S.eq])S=fresh();
+  render();
+}
+window.claude?.hot?.snapshot(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
