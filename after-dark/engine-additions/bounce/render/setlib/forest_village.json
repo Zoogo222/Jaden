@@ -1,0 +1,10 @@
+{
+  "use": "a log-cabin village in a clearing in the forest: village square, cabins with lit windows, the village bell, a well, the path into the dark woods, pines all around (look dusk / night / day)",
+  "look": "dusk",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [-18, -10, 18, 14],
+  "regions": [[[-26, -18, 26, 22], "grass"]],
+  "lanes": [[-40, 10, 40, 10], [-40, 16, 40, 16]],
+  "spots": [[-17, 6, 200], [18, 7, 160], [-14, 15, 210]]
+}

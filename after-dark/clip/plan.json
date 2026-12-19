@@ -1,0 +1,2774 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "ben": "ben",
+  "nora": "nora",
+  "kai": "kai",
+  "fogg": "fogg",
+  "grandma": "grandma",
+  "dad": "dad"
+ },
+ "beats": [
+  {
+   "text": "In this village, if you're outside after dark, the ground swallows you.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "jax": [
+     -9,
+     1,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      2,
+      1
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 2.0,
+     "slam": true,
+     "at": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 4.0,
+     "dur": 0.4,
+     "at": "w10"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "kick": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So when the sunset bell rings, everybody runs home.",
+   "set": "forest_village",
+   "place": {
+    "ben": [
+     10,
+     -2,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "to": [
+      -22,
+      -2
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "terror",
+     "at": "w1"
+    }
+   ],
+   "followers": [
+    {
+     "leader": "ben",
+     "n": 6,
+     "cols": 3,
+     "gap": 4.2,
+     "back": 4.4,
+     "row": 4.0,
+     "gait": "run"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "ben",
+     "size": "wide",
+     "height": "high",
+     "az": 20,
+     "follow": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "DONG!",
+     "pos": [
+      11,
+      -13,
+      10.5
+     ],
+     "show": "w3",
+     "sfx": "ding"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "home": "the cabins of the village are their homes; they run to the cabin doors"
+   }
+  },
+  {
+   "text": "The mailman was late once.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "fogg": [
+     6,
+     2,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "arm": "down",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "walk",
+     "to": [
+      -2,
+      2
+     ],
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now he lives underground.",
+   "set": "forest_village",
+   "look": "day",
+   "place": {
+    "fogg": [
+     0,
+     1,
+     15,
+     4.2
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "wave",
+     "face": "sad",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "I'm Leo, the slowest kid in the whole village.",
+   "set": "forest_village",
+   "look": "day",
+   "place": {
+    "leo": [
+     -6,
+     3,
+     -90
+    ],
+    "nora": [
+     -4,
+     -1,
+     -90
+    ],
+    "kai": [
+     -6,
+     -6,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "run",
+     "to": [
+      16,
+      -1
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      16,
+      -6
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      3,
+      3
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "pain",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "medium",
+     "height": "ground",
+     "az": 30,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "follow": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Every single night, I barely make it inside.",
+   "set": "forest_village",
+   "place": {
+    "leo": [
+     4,
+     3,
+     140
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      -15,
+      -15.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "hide",
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "door_close",
+     "gain": 0.8,
+     "at": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -16.8,
+      -16.3,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -16.8,
+       -16.3,
+       -100
+      ],
+      [
+       "w7",
+       -16.8,
+       -16.3,
+       -100
+      ],
+      [
+       "w7+0.18",
+       -16.8,
+       -16.3,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "inside": "he dives through the cabin door and it slams behind him"
+   }
+  },
+  {
+   "text": "My grandma told me one secret.",
+   "set": "bedroom",
+   "place": {
+    "grandma": [
+     -5.9,
+     -3.0,
+     -90
+    ],
+    "leo": [
+     -2.0,
+     -1.6,
+     50
+    ]
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": -55
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "sit",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "point",
+     "xy": [
+      -2.2,
+      -2.6
+     ],
+     "face": "sus",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The Night Keeper can't touch anyone glowing with fireflies.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "leo": [
+     0,
+     2,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "nk",
+     "style": "gatekeeper:reach:red:bark",
+     "scale": 2.4,
+     "at": [
+      0,
+      -10,
+      0
+     ],
+     "walk": [
+      [
+       "w0",
+       0,
+       -7
+      ]
+     ],
+     "speed": 3.0,
+     "pecks": [
+      "w5"
+     ]
+    },
+    {
+     "id": "ff7_0",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -1.04,
+      4.08,
+      234.33641029434736
+     ],
+     "z": 1.75,
+     "hover": 0.35
+    },
+    {
+     "id": "ff7_1",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -2.43,
+      1.44,
+      20.879612918894452
+     ],
+     "z": 3.28,
+     "hover": 0.35
+    },
+    {
+     "id": "ff7_2",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      2.48,
+      2.59,
+      25.147952486862817
+     ],
+     "z": 1.82,
+     "hover": 0.35
+    },
+    {
+     "id": "ff7_3",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -2.55,
+      3.31,
+      44.568706013872415
+     ],
+     "z": 2.28,
+     "hover": 0.35
+    },
+    {
+     "id": "ff7_4",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -2.06,
+      -0.12,
+      207.7570615022995
+     ],
+     "z": 2.89,
+     "hover": 0.35
+    },
+    {
+     "id": "ff7_5",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      2.21,
+      1.67,
+      309.04864525752464
+     ],
+     "z": 2.51,
+     "hover": 0.35
+    },
+    {
+     "id": "ff7_6",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      1.41,
+      3.81,
+      111.05345667669637
+     ],
+     "z": 4.36,
+     "hover": 0.35
+    },
+    {
+     "id": "ff7_7",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      1.12,
+      4.42,
+      230.00884881342625
+     ],
+     "z": 2.8,
+     "hover": 0.35
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "sparkle",
+     "gain": 0.5,
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then one evening, my little sister Mia chased her ball into the forest.",
+   "set": "forest_village",
+   "place": {
+    "mia": [
+     3,
+     4,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      1.5,
+      2,
+      0
+     ],
+     "path": [
+      [
+       0,
+       1.5,
+       2,
+       0
+      ],
+      [
+       "w6",
+       1.5,
+       0.5,
+       0
+      ],
+      [
+       "w12",
+       0,
+       -24,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      0,
+      -20
+     ],
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w7",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "The bell rang.",
+   "set": "forest_village",
+   "place": {
+    "leo": [
+     6,
+     -6,
+     30
+    ]
+   },
+   "signs": [
+    {
+     "text": "DONG!",
+     "pos": [
+      11,
+      -13,
+      10.5
+     ],
+     "show": "w1",
+     "sfx": "ding"
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everyone slammed their doors.",
+   "set": "forest_village",
+   "place": {
+    "leo": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -16.8,
+      -16.3,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -16.8,
+       -16.3,
+       -100
+      ],
+      [
+       "w1",
+       -16.8,
+       -16.3,
+       -100
+      ],
+      [
+       "w1+0.18",
+       -16.8,
+       -16.3,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "doors",
+     "pos": [
+      13.2,
+      -16.0,
+      0
+     ],
+     "path": [
+      [
+       0,
+       13.2,
+       -16.0,
+       -100
+      ],
+      [
+       "w2",
+       13.2,
+       -16.0,
+       -100
+      ],
+      [
+       "w2+0.18",
+       13.2,
+       -16.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "door_close",
+     "gain": 0.8,
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "door_close",
+     "gain": 0.8,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:door",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "prop:doors",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia didn't come back.",
+   "set": "forest_village",
+   "place": {
+    "leo": [
+     0,
+     -10,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "turn": -40,
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I ran out after her.",
+   "set": "forest_village",
+   "place": {
+    "leo": [
+     -12,
+     0,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      6,
+      -8
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The sun went down, and the ground cracked open.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "leo": [
+     3,
+     1,
+     -20
+    ],
+    "mia": [
+     -2.5,
+     -2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 1.2,
+     "slam": true,
+     "at": "w7"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "kick": "w7"
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia was already sinking up to her waist.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "mia": [
+     0,
+     0,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 2.4,
+     "dur": 0.8,
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "scream",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then the Night Keeper climbed out of the trees.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "leo": [
+     2,
+     2,
+     0
+    ],
+    "mia": [
+     -2,
+     1,
+     0,
+     2.4
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "nk",
+     "style": "gatekeeper:reach:red:bark",
+     "scale": 3.0,
+     "at": [
+      0,
+      -30,
+      0
+     ],
+     "z_keys": [
+      [
+       "w0",
+       -22
+      ],
+      [
+       "w8",
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "scream",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "metal_heavy",
+     "gain": 0.6,
+     "at": "w5"
+    }
+   ],
+   "frames": [
+    {
+     "name": "keeper",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "size": [
+      12,
+      8,
+      22
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "prop:keeper",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "trees": "the forest of pines is the whole background"
+   }
+  },
+  {
+   "text": "Its eyes glowed red.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "nk",
+     "style": "gatekeeper:reach:red:bark",
+     "scale": 3.0,
+     "at": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "keeper",
+     "pos": [
+      0,
+      -25,
+      15
+     ],
+     "size": [
+      8,
+      6,
+      8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:keeper",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     "w2",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Dad screamed from the window, but nobody would open their door.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "dad": [
+     -18.4,
+     -15.4,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      13.2,
+      -16.0,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "point",
+     "xy": [
+      0,
+      0
+     ],
+     "face": "scream",
+     "at": "w2"
+    },
+    {
+     "who": "dad",
+     "do": "sfx",
+     "name": "wood_knock",
+     "gain": 0.6,
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": "prop:door",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "window": "Dad stands right at his cabin's glowing window"
+   }
+  },
+  {
+   "text": "I started sinking too.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "leo": [
+     2,
+     1,
+     -10
+    ],
+    "mia": [
+     -2,
+     0.5,
+     15,
+     2.4
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sink",
+     "to": 1.6,
+     "slam": true,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 5,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That's when I remembered why I'm always last home.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0,
+     1.6
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "home": "flashback line; the cabins behind him are the village homes"
+   }
+  },
+  {
+   "text": "I stop every night to watch the fireflies.",
+   "set": "forest_village",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "ff20_0",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      3.24,
+      -3.18,
+      275.9433322905519
+     ],
+     "z": 5.62,
+     "hover": 0.35
+    },
+    {
+     "id": "ff20_1",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -0.23,
+      2.8,
+      325.78045007993234
+     ],
+     "z": 5.49,
+     "hover": 0.35
+    },
+    {
+     "id": "ff20_2",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -2.62,
+      -2.29,
+      148.14830233474441
+     ],
+     "z": 5.98,
+     "hover": 0.35
+    },
+    {
+     "id": "ff20_3",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      2.56,
+      0.94,
+      342.01407886326007
+     ],
+     "z": 3.8,
+     "hover": 0.35
+    },
+    {
+     "id": "ff20_4",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      0.82,
+      2.09,
+      327.1089041626006
+     ],
+     "z": 3.34,
+     "hover": 0.35
+    },
+    {
+     "id": "ff20_5",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -3.4,
+      0.67,
+      290.0106252952793
+     ],
+     "z": 3.97,
+     "hover": 0.35
+    },
+    {
+     "id": "ff20_6",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      3.22,
+      0.81,
+      12.634975259406946
+     ],
+     "z": 2.38,
+     "hover": 0.35
+    },
+    {
+     "id": "ff20_7",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      1.43,
+      2.65,
+      102.0500715808782
+     ],
+     "z": 4.76,
+     "hover": 0.35
+    },
+    {
+     "id": "ff20_8",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      1.46,
+      1.42,
+      8.404101850980549
+     ],
+     "z": 4.82,
+     "hover": 0.35
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And I know exactly where they sleep.",
+   "set": "forest_village",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -3,
+     2,
+     -20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "ff21_0",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      5.7,
+      -7.82,
+      228.59997854569943
+     ],
+     "z": 0.34,
+     "hover": 0.35
+    },
+    {
+     "id": "ff21_1",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      5.32,
+      -7.52,
+      290.82754870323396
+     ],
+     "z": 0.36,
+     "hover": 0.35
+    },
+    {
+     "id": "ff21_2",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      4.27,
+      -9.02,
+      1.145027019706979
+     ],
+     "z": 0.29,
+     "hover": 0.35
+    },
+    {
+     "id": "ff21_3",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      4.57,
+      -9.25,
+      285.75036786850745
+     ],
+     "z": 0.22,
+     "hover": 0.35
+    },
+    {
+     "id": "ff21_4",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      5.05,
+      -8.54,
+      359.12203519295366
+     ],
+     "z": 0.47,
+     "hover": 0.35
+    },
+    {
+     "id": "ff21_5",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      5.89,
+      -9.89,
+      12.265221360591632
+     ],
+     "z": 0.26,
+     "hover": 0.35
+    },
+    {
+     "id": "ff21_6",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      4.44,
+      -8.99,
+      342.70708216464413
+     ],
+     "z": 0.28,
+     "hover": 0.35
+    },
+    {
+     "id": "ff21_7",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      5.87,
+      -7.72,
+      44.95575644895909
+     ],
+     "z": 0.56,
+     "hover": 0.35
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "xy": [
+      5,
+      -9
+     ],
+     "face": "smug",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "sleep": "the fireflies rest in a glowing pile on the ground by the trees where he points"
+   }
+  },
+  {
+   "text": "I yelled as loud as I could.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0,
+     1.6
+    ],
+    "mia": [
+     -3.5,
+     0,
+     20,
+     2.4
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": {
+      "larm.swing": 150,
+      "rarm.swing": 150,
+      "head.nod": -15
+     },
+     "face": "scream",
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "whoosh",
+     "gain": 0.6,
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Hundreds of fireflies flew out of the trees and covered us.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "leo": [
+     2,
+     1,
+     0,
+     1.6
+    ],
+    "mia": [
+     -2.5,
+     0.5,
+     10,
+     2.4
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "sw0",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      17.27,
+      -33.16,
+      0
+     ],
+     "z": 3.78,
+     "hover": 0.35,
+     "speed": 19.389979265879692,
+     "walk": [
+      [
+       "w0",
+       4.61,
+       -0.33
+      ]
+     ]
+    },
+    {
+     "id": "sw1",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -13.55,
+      -29.55,
+      0
+     ],
+     "z": 2.66,
+     "hover": 0.35,
+     "speed": 19.64026367078173,
+     "walk": [
+      [
+       "w0",
+       -4.34,
+       0.15
+      ]
+     ]
+    },
+    {
+     "id": "sw2",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      9.24,
+      -29.79,
+      0
+     ],
+     "z": 3.54,
+     "hover": 0.35,
+     "speed": 21.873672630267965,
+     "walk": [
+      [
+       "w0",
+       3.79,
+       1.28
+      ]
+     ]
+    },
+    {
+     "id": "sw3",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      12.46,
+      -28.11,
+      0
+     ],
+     "z": 3.97,
+     "hover": 0.35,
+     "speed": 20.967931641104535,
+     "walk": [
+      [
+       "w0",
+       -3.62,
+       1.87
+      ]
+     ]
+    },
+    {
+     "id": "sw4",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      11.43,
+      -30.31,
+      0
+     ],
+     "z": 3.72,
+     "hover": 0.35,
+     "speed": 21.284256874002544,
+     "walk": [
+      [
+       "w0",
+       4.14,
+       0.6
+      ]
+     ]
+    },
+    {
+     "id": "sw5",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -1.14,
+      -26.82,
+      0
+     ],
+     "z": 3.77,
+     "hover": 0.35,
+     "speed": 19.579612474186675,
+     "walk": [
+      [
+       "w0",
+       -3.21,
+       2.17
+      ]
+     ]
+    },
+    {
+     "id": "sw6",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -14.14,
+      -30.77,
+      0
+     ],
+     "z": 4.45,
+     "hover": 0.35,
+     "speed": 17.564862822431202,
+     "walk": [
+      [
+       "w0+0.24",
+       0.79,
+       -0.51
+      ]
+     ]
+    },
+    {
+     "id": "sw7",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -20.29,
+      -31.24,
+      0
+     ],
+     "z": 3.72,
+     "hover": 0.35,
+     "speed": 22.565305446980197,
+     "walk": [
+      [
+       "w0+0.28",
+       -1.12,
+       1.7
+      ]
+     ]
+    },
+    {
+     "id": "sw8",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -9.31,
+      -30.95,
+      0
+     ],
+     "z": 4.33,
+     "hover": 0.35,
+     "speed": 20.391947759288264,
+     "walk": [
+      [
+       "w0+0.32",
+       0.94,
+       2.91
+      ]
+     ]
+    },
+    {
+     "id": "sw9",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      12.49,
+      -26.93,
+      0
+     ],
+     "z": 4.49,
+     "hover": 0.35,
+     "speed": 17.90421118308676,
+     "walk": [
+      [
+       "w0+0.36",
+       -2.6,
+       2.34
+      ]
+     ]
+    },
+    {
+     "id": "sw10",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      4.08,
+      -24.55,
+      0
+     ],
+     "z": 2.5,
+     "hover": 0.35,
+     "speed": 23.800051750765988,
+     "walk": [
+      [
+       "w0+0.40",
+       -0.78,
+       0.18
+      ]
+     ]
+    },
+    {
+     "id": "sw11",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -20.97,
+      -25.9,
+      0
+     ],
+     "z": 4.06,
+     "hover": 0.35,
+     "speed": 23.78988517655148,
+     "walk": [
+      [
+       "w0+0.44",
+       -0.4,
+       1.27
+      ]
+     ]
+    },
+    {
+     "id": "sw12",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      1.7,
+      -24.12,
+      0
+     ],
+     "z": 4.25,
+     "hover": 0.35,
+     "speed": 18.769140423295998,
+     "walk": [
+      [
+       "w0+0.48",
+       2.99,
+       -1.76
+      ]
+     ]
+    },
+    {
+     "id": "sw13",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -13.49,
+      -33.24,
+      0
+     ],
+     "z": 3.4,
+     "hover": 0.35,
+     "speed": 17.57315926283296,
+     "walk": [
+      [
+       "w0+0.52",
+       -0.34,
+       0.15
+      ]
+     ]
+    },
+    {
+     "id": "sw14",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -12.5,
+      -32.96,
+      0
+     ],
+     "z": 3.59,
+     "hover": 0.35,
+     "speed": 17.35743955913839,
+     "walk": [
+      [
+       "w0+0.56",
+       4.68,
+       -0.19
+      ]
+     ]
+    },
+    {
+     "id": "sw15",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -10.87,
+      -29.78,
+      0
+     ],
+     "z": 4.7,
+     "hover": 0.35,
+     "speed": 19.557540223713158,
+     "walk": [
+      [
+       "w0+0.60",
+       -5.15,
+       -0.25
+      ]
+     ]
+    },
+    {
+     "id": "sw16",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      13.81,
+      -25.05,
+      0
+     ],
+     "z": 4.06,
+     "hover": 0.35,
+     "speed": 19.300977651451536,
+     "walk": [
+      [
+       "w0+0.64",
+       0.43,
+       3.39
+      ]
+     ]
+    },
+    {
+     "id": "sw17",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      6.14,
+      -31.62,
+      0
+     ],
+     "z": 2.89,
+     "hover": 0.35,
+     "speed": 19.276931303671304,
+     "walk": [
+      [
+       "w0+0.68",
+       -3.47,
+       -2.1
+      ]
+     ]
+    },
+    {
+     "id": "sw18",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      2.2,
+      -25.73,
+      0
+     ],
+     "z": 2.33,
+     "hover": 0.35,
+     "speed": 21.04990834827496,
+     "walk": [
+      [
+       "w0+0.72",
+       2.33,
+       -1.4
+      ]
+     ]
+    },
+    {
+     "id": "sw19",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      14.76,
+      -31.52,
+      0
+     ],
+     "z": 4.85,
+     "hover": 0.35,
+     "speed": 16.628603180520514,
+     "walk": [
+      [
+       "w0+0.76",
+       -3.7,
+       2.61
+      ]
+     ]
+    },
+    {
+     "id": "sw20",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -11.66,
+      -28.39,
+      0
+     ],
+     "z": 3.41,
+     "hover": 0.35,
+     "speed": 19.596759616632106,
+     "walk": [
+      [
+       "w0+0.80",
+       -0.22,
+       0.09
+      ]
+     ]
+    },
+    {
+     "id": "sw21",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -5.4,
+      -26.14,
+      0
+     ],
+     "z": 2.43,
+     "hover": 0.35,
+     "speed": 22.93912615786526,
+     "walk": [
+      [
+       "w0+0.84",
+       -2.84,
+       -1.17
+      ]
+     ]
+    },
+    {
+     "id": "sw22",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -14.38,
+      -29.51,
+      0
+     ],
+     "z": 3.27,
+     "hover": 0.35,
+     "speed": 16.6543978106957,
+     "walk": [
+      [
+       "w0+0.88",
+       2.74,
+       3.48
+      ]
+     ]
+    },
+    {
+     "id": "sw23",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      8.32,
+      -28.61,
+      0
+     ],
+     "z": 3.67,
+     "hover": 0.35,
+     "speed": 20.209013553406837,
+     "walk": [
+      [
+       "w0+0.92",
+       -3.22,
+       -1.71
+      ]
+     ]
+    },
+    {
+     "id": "sw24",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -18.2,
+      -25.23,
+      0
+     ],
+     "z": 4.59,
+     "hover": 0.35,
+     "speed": 19.982451878627835,
+     "walk": [
+      [
+       "w0+0.96",
+       1.15,
+       3.74
+      ]
+     ]
+    },
+    {
+     "id": "sw25",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      4.62,
+      -31.08,
+      0
+     ],
+     "z": 2.96,
+     "hover": 0.35,
+     "speed": 18.795041370674593,
+     "walk": [
+      [
+       "w0+1.00",
+       -2.07,
+       -2.04
+      ]
+     ]
+    },
+    {
+     "id": "sw26",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -6.98,
+      -30.12,
+      0
+     ],
+     "z": 3.26,
+     "hover": 0.35,
+     "speed": 22.53195140766509,
+     "walk": [
+      [
+       "w0+1.04",
+       1.05,
+       3.79
+      ]
+     ]
+    },
+    {
+     "id": "sw27",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      -10.76,
+      -31.22,
+      0
+     ],
+     "z": 2.27,
+     "hover": 0.35,
+     "speed": 17.73806940872667,
+     "walk": [
+      [
+       "w0+1.08",
+       -4.9,
+       0.84
+      ]
+     ]
+    },
+    {
+     "id": "sw28",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      0.11,
+      -32.9,
+      0
+     ],
+     "z": 3.39,
+     "hover": 0.35,
+     "speed": 16.967434661241434,
+     "walk": [
+      [
+       "w0+1.12",
+       1.76,
+       3.8
+      ]
+     ]
+    },
+    {
+     "id": "sw29",
+     "style": "firefly",
+     "scale": 0.36,
+     "at": [
+      15.76,
+      -31.41,
+      0
+     ],
+     "z": 4.55,
+     "hover": 0.35,
+     "speed": 17.98082064166219,
+     "walk": [
+      [
+       "w0+1.16",
+       -4.58,
+       -0.42
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "sparkle",
+     "gain": 0.6,
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "trees": "they pour out of the pine forest behind the kids"
+   }
+  },
+  {
+   "text": "We glowed like lanterns.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "leo": [
+     2.2,
+     1,
+     -10,
+     1.6
+    ],
+    "mia": [
+     -2.2,
+     1,
+     10,
+     2.4
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "ff24_0",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -1.19,
+      -3.93,
+      65.73307930362628
+     ],
+     "z": 4.99,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_1",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      1.7,
+      5.64,
+      33.04318080930925
+     ],
+     "z": 4.03,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_2",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      2.89,
+      5.04,
+      260.80175825942104
+     ],
+     "z": 4.06,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_3",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -4.75,
+      2.83,
+      355.6472217192031
+     ],
+     "z": 1.46,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_4",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -5.14,
+      0.45,
+      266.09384495226635
+     ],
+     "z": 2.78,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_5",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -1.74,
+      5.86,
+      30.642622466406323
+     ],
+     "z": 4.04,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_6",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      2.5,
+      -2.77,
+      117.67342318358597
+     ],
+     "z": 2.22,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_7",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -4.53,
+      -0.23,
+      321.7286566791931
+     ],
+     "z": 4.7,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_8",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -2.07,
+      5.68,
+      25.05975359589047
+     ],
+     "z": 1.39,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_9",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -2.56,
+      -3.34,
+      294.8941527692566
+     ],
+     "z": 4.97,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_10",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      2.93,
+      -2.56,
+      267.40262462641294
+     ],
+     "z": 4.7,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_11",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      3.99,
+      3.66,
+      55.53993519408639
+     ],
+     "z": 1.57,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_12",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -4.9,
+      1.63,
+      350.5526262674555
+     ],
+     "z": 1.53,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_13",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -5.19,
+      0.82,
+      275.40237189279856
+     ],
+     "z": 3.13,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_14",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      0.23,
+      5.9,
+      93.9452084364068
+     ],
+     "z": 3.58,
+     "hover": 0.35
+    },
+    {
+     "id": "ff24_15",
+     "style": "firefly",
+     "scale": 0.38,
+     "at": [
+      -2.8,
+      -2.79,
+      286.11792318640835
+     ],
+     "z": 2.61,
+     "hover": 0.35
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "sparkle",
+     "gain": 0.6,
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The Night Keeper screamed and sank back into the forest.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "nk",
+     "style": "gatekeeper:reach:red:bark",
+     "scale": 3.0,
+     "at": [
+      0,
+      -28,
+      0
+     ],
+     "z_keys": [
+      [
+       "w4",
+       0
+      ],
+      [
+       "w9",
+       -24
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "keeper",
+     "pos": [
+      0,
+      -28,
+      0
+     ],
+     "size": [
+      12,
+      8,
+      22
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:keeper",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "sank": "the Night Keeper (a creature) sinks into the ground behind the trees"
+   },
+   "sfx": [
+    [
+     "metal_heavy",
+     "w3",
+     0.7
+    ],
+    [
+     "whoosh",
+     "w5",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "The ground spat us right back out.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "leo": [
+     2.6,
+     1,
+     -10,
+     1.6
+    ],
+    "mia": [
+     -2.6,
+     1,
+     10,
+     2.4
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pop",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "pop",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now everybody waits for me after the bell.",
+   "set": "forest_village",
+   "place": {
+    "leo": [
+     -9,
+     3,
+     -90
+    ],
+    "ben": [
+     5,
+     -3,
+     -20
+    ],
+    "nora": [
+     9.5,
+     1,
+     -40
+    ],
+    "dad": [
+     3,
+     -6,
+     0
+    ],
+    "mia": [
+     9,
+     -5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      -1,
+      3
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ]
+  },
+  {
+   "text": "Except the mailman.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "fogg": [
+     0,
+     1,
+     10,
+     4.2
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He's still underground.",
+   "set": "forest_village",
+   "look": "night",
+   "place": {
+    "fogg": [
+     0,
+     1,
+     10,
+     4.2
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "wave",
+     "face": "cry",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}
