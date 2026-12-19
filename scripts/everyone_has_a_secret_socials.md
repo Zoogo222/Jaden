@@ -18,6 +18,8 @@ Part 2 is next: what's Nora's secret? 👀
 In this town, say someone's secret and they SINK 😱 the mayor had a list of everyone's… 📜🐦 #roblox #robloxstory #inthistown #fyp #storytime #robloxanimation #secret
 
 ## Instagram Reels
+Cover: covers/everyone_has_a_secret_instagram.png (Edit cover -> Add from camera roll; fits the profile grid)
+
 If anyone says your secret out loud, you sink. 🕳️ The mayor read EVERYONE's secrets... except his own. 👀
 Part 2 coming: Nora's secret 🤫
 #roblox #robloxstory #inthistown #reels #storytime #animation

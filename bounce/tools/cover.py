@@ -1,6 +1,8 @@
 """Cover image (thumbnail) for a video: big posed characters over a blurred frame of the video, a bold title.
 
     python make_video.py cover <name>            -> bounce/clips/<name>/cover.png (1080x1920, for Shorts/TikTok/Reels)
+                                                    + cover_instagram.png (title and characters inside the middle
+                                                    3:4, so the Instagram profile grid doesn't cut them off)
     python make_video.py cover <name> --redo     re-draw the characters too (after changing them in cover.json)
 
 Reads bounce/clips/<name>/cover.json. If it is missing, a starter one is written from plan.json (the first two cast
@@ -42,6 +44,7 @@ ROOT = os.path.dirname(B)
 sys.path.insert(0, HERE)
 FONT = os.path.join(ROOT, "assets", "fonts", "Montserrat-900.ttf")
 W, H = 1080, 1920
+IG_SCALE = 0.72        # Instagram cover: everything inside the middle 3:4 that the profile grid shows
 YELLOW, WHITE, RED = (255, 214, 0, 255), (255, 255, 255, 255), (230, 30, 40)
 
 
@@ -171,7 +174,8 @@ def make(clip, redo=False):
         json.dump(starter(clip), open(cj, "w", encoding="utf8"), indent=1)
         print("wrote a starter", cj, "(edit the title, characters and background moment, then run again)")
     cfg = json.load(open(cj, encoding="utf8"))
-    canvas = background(clip, cfg.get("background", {}))
+    bg = background(clip, cfg.get("background", {}))
+    canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))           # title + characters, laid over bg below
     paths = render_characters(clip, cfg["characters"], redo)
     for c, p in zip(cfg["characters"], paths):
         im = cutout(p, int(c.get("height", 1000)))
@@ -195,8 +199,18 @@ def make(clip, redo=False):
     if cfg.get("badge"):
         badge(canvas, cfg["badge"], 820, y + 60)
     out = os.path.join(clip, "cover.png")
-    canvas.convert("RGB").save(out)
+    full = bg.copy()
+    full.alpha_composite(canvas)
+    full.convert("RGB").save(out)
     print("cover ->", out)
+    # Instagram: the profile grid shows only the middle 3:4 (1080x1440, y 240..1680) of a Reel's cover, so the
+    # same picture with the title and characters shrunk into that middle part
+    ig = bg.copy()
+    small = canvas.resize((int(W * IG_SCALE), int(H * IG_SCALE)), Image.LANCZOS)
+    ig.alpha_composite(small, ((W - small.width) // 2, (H - small.height) // 2))
+    out_ig = os.path.join(clip, "cover_instagram.png")
+    ig.convert("RGB").save(out_ig)
+    print("instagram cover ->", out_ig)
     return out
 
 

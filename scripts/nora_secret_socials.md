@@ -19,6 +19,8 @@ Part 1: "In This Town, Everyone Has a SECRET"
 Part 2: I talk in my sleep… and Nora's secret almost came out 😴🎤🕳️ #roblox #robloxstory #inthistown #fyp #storytime #part2 #robloxanimation
 
 ## Instagram Reels
+Cover: covers/nora_secret_instagram.png (Edit cover -> Add from camera roll; fits the profile grid)
+
 I stopped talking for 3 days to keep Nora's secret. 🤐 Then Jax hid a microphone next to my bed. 🎤😴
 Who wrote the mayor's list? Part 3 soon 👀
 #roblox #robloxstory #inthistown #reels #storytime #part2

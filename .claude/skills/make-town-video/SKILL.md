@@ -114,7 +114,8 @@ The first run writes a starter `bounce/clips/<name>/cover.json`; edit it, then r
 - **Background:** a moment of the video (`"at"` seconds) that shows the place, blurred automatically.
 
 Look at `cover.png` yourself. Check that faces are visible, the title reads, and nothing is cut off. Fix and re-run.
-Then copy it to `covers/<name>.png`. Characters are cached in `cover_chars/`; `--redo` re-draws them.
+It also makes `cover_instagram.png`: the same picture with everything inside the middle 3:4, because the
+Instagram profile grid crops Reel covers. Copy both to `covers/<name>.png` and `covers/<name>_instagram.png`. Characters are cached in `cover_chars/`; `--redo` re-draws them.
 
 ## 9. Post for socials
 
@@ -125,7 +126,8 @@ Write `scripts/<name>_socials.md` (example: `scripts/nora_secret_socials.md`). G
   there is a next part and the name of the previous part if there is one; 5-7 hashtags
   (#roblox #robloxstory #inthistown #shorts + 2-3 about the story).
 - **TikTok:** one line under 150 characters + 5-7 hashtags (#fyp instead of #shorts).
-- **Instagram Reels:** 2 short lines + "Part N soon" + 5-6 hashtags (#reels).
+- **Instagram Reels:** tell them to use `covers/<name>_instagram.png` as the cover (Edit cover -> Add from camera
+  roll); 2 short lines + "Part N soon" + 5-6 hashtags (#reels).
 - **Pinned comment:** a question that makes people reply (their own guess, their own version of the rule).
 
 Rules: kid-safe, no spoilers of the twist in titles, no real people or brands besides the platform tags, no
