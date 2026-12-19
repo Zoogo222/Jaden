@@ -1,0 +1,25 @@
+{
+  "name": "june",
+  "role": "Kai's mom",
+  "height": 1.16,
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    14770789212
+  ],
+  "shirt": 7602647632,
+  "pants": 6432414011,
+  "mixed_from": {
+    "like": "mom",
+    "shirt": "mia",
+    "pants": null,
+    "hair": "rosa"
+  }
+}

@@ -1,0 +1,1710 @@
+{
+ "cast": {
+  "kai": "kai",
+  "hana": "hana",
+  "vex": "vex",
+  "june": "june",
+  "jax": "jax",
+  "lily": "lily",
+  "milo": "milo",
+  "ben": "ben",
+  "zoe": "zoe",
+  "lunchlady": "lunchlady",
+  "dex": "dex",
+  "theo": "theo"
+ },
+ "beats": [
+  {
+   "text": "In this town, everyone has a secret, and secrets make you sink.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -12,
+     0.5,
+     -90
+    ],
+    "lily": [
+     9,
+     -1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "at": "w10",
+     "to": 2.2,
+     "slam": true
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w10",
+     "face": "scream"
+    },
+    {
+     "who": "lily",
+     "do": "shock",
+     "at": "w11"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SECRET",
+     "over": "jax",
+     "show": "w5",
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Keep one too long, and the ground swallows you forever.",
+   "set": "baseplate",
+   "place": {
+    "milo": [
+     0,
+     0,
+     0,
+     1.5
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "milo",
+     "do": "sink",
+     "at": "w6",
+     "to": 5.6,
+     "slam": true
+    },
+    {
+     "who": "milo",
+     "do": "vanish",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Ben hid a bad grade and sank to his knees in class.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     0,
+     0,
+     0
+    ],
+    "zoe": [
+     6,
+     -1.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "homework",
+     "until": "w6"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "at": "w6",
+     "to": 1.2,
+     "slam": true
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "signs": [
+    {
+     "text": "F-",
+     "over": "ben",
+     "show": "w3",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "The lunch lady ate the last cookie and went down to her belt.",
+   "set": "cafeteria",
+   "place": {
+    "lunchlady": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunchlady",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie",
+     "until": "w8"
+    },
+    {
+     "who": "lunchlady",
+     "do": "sink",
+     "at": "w8",
+     "to": 2.4,
+     "slam": true
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "But the second you tell the truth, you get so light you float.",
+   "set": "park",
+   "place": {
+    "lily": [
+     -4,
+     0.5,
+     30
+    ],
+    "dex": [
+     2,
+     1,
+     -10,
+     2.0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "talk"
+    },
+    {
+     "who": "dex",
+     "do": "pop",
+     "at": "w6"
+    },
+    {
+     "who": "dex",
+     "do": "fly",
+     "at": "w11",
+     "h": 4.5
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w11",
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "shock",
+     "at": "w12"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w11",
+     "on": [
+      "dex",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm Kai, and I have the heaviest secret in town.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0,
+     1.0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "wave",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "at": "w5",
+     "to": 1.6,
+     "slam": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "HEAVIEST SECRET",
+     "over": "kai",
+     "show": "w5",
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "I'm twelve, and I still sleep with a night light.",
+   "set": "bedroom",
+   "place": {
+    "kai": [
+     -8.6,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "night light",
+     "pos": [
+      -6.0,
+      -2.0,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "high",
+     "az": 20
+    },
+    {
+     "at": "w5",
+     "on": "prop:night light",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "My best friend Hana stands on my shoes so I don't drop through the cafeteria floor.",
+   "set": "cafeteria",
+   "place": {
+    "kai": [
+     -1.1,
+     1,
+     30,
+     1.2
+    ],
+    "hana": [
+     1.1,
+     1.3,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "hana",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "hana",
+     "do": "hug",
+     "at": "w6",
+     "to": "kai"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "at": "w10",
+     "to": 1.4
+    }
+   ],
+   "contacts": [
+    [
+     "kai",
+     "hana",
+     0,
+     "end"
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Then the new kid, Vex, showed up.",
+   "set": "school_front",
+   "place": {
+    "vex": [
+     -14,
+     0.5,
+     -90
+    ],
+    "kai": [
+     6,
+     -1,
+     120,
+     1.2
+    ],
+    "hana": [
+     9,
+     -1.2,
+     120
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "who": "vex",
+     "do": "turn",
+     "at": "w3",
+     "yaw": 0
+    },
+    {
+     "who": "vex",
+     "do": "face",
+     "at": "w5",
+     "face": "evil"
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NEW KID",
+     "over": "vex",
+     "show": "w3",
+     "color": "#a855f7"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vex",
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Vex can smell secrets.",
+   "set": "school_hall",
+   "place": {
+    "vex": [
+     -3,
+     1.5,
+     40
+    ],
+    "theo": [
+     3,
+     -0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "look",
+     "at": 0,
+     "turn": 25,
+     "nod": -10
+    },
+    {
+     "who": "vex",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SECRET",
+     "over": "theo",
+     "show": "w3",
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "He doesn't tell them.",
+   "set": "school_hall",
+   "place": {
+    "vex": [
+     -3,
+     1.5,
+     40
+    ],
+    "theo": [
+     3,
+     -0.5,
+     -20,
+     0.6
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug"
+    },
+    {
+     "who": "vex",
+     "do": "look",
+     "at": "w2",
+     "turn": -20
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "He makes you keep them.",
+   "set": "school_hall",
+   "place": {
+    "vex": [
+     -3,
+     1.5,
+     40
+    ],
+    "theo": [
+     3,
+     -0.5,
+     -20,
+     0.6
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      3,
+      -0.5
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "theo",
+     "do": "sink",
+     "at": "w2",
+     "to": 2.0,
+     "slam": true
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w2",
+     "face": "scream"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "vex",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He pointed at my mom in the driveway and whispered, \"Don't tell him.\"",
+   "set": "driveway",
+   "place": {
+    "vex": [
+     -4,
+     1,
+     30
+    ],
+    "june": [
+     3,
+     0,
+     -30
+    ],
+    "kai": [
+     8,
+     -4,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      3,
+      0
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "june",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    },
+    {
+     "who": "vex",
+     "do": "face",
+     "at": "w8",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "DON'T TELL HIM",
+     "over": "vex",
+     "show": "w9",
+     "color": "#a855f7"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "vex",
+      "june"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She sank to her waist.",
+   "set": "driveway",
+   "place": {
+    "june": [
+     3,
+     0,
+     -10
+    ],
+    "kai": [
+     7,
+     -2,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "june",
+     "do": "sink",
+     "at": "w1",
+     "to": 2.2,
+     "slam": true
+    },
+    {
+     "who": "june",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then her shoulders.",
+   "set": "driveway",
+   "place": {
+    "june": [
+     3,
+     0,
+     -10,
+     2.2
+    ],
+    "kai": [
+     7,
+     -2,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "june",
+     "do": "sink",
+     "at": "w2",
+     "to": 3.5,
+     "slam": true
+    },
+    {
+     "who": "june",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I begged her to say it.",
+   "set": "driveway",
+   "place": {
+    "june": [
+     3,
+     0,
+     -10,
+     3.5
+    ],
+    "kai": [
+     6.5,
+     -1,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "sob"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "june",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She shook her head.",
+   "set": "driveway",
+   "place": {
+    "june": [
+     3,
+     0,
+     -10,
+     3.5
+    ]
+   },
+   "do": [
+    {
+     "who": "june",
+     "do": "look",
+     "at": 0,
+     "turn": -25,
+     "nod": 0
+    },
+    {
+     "who": "june",
+     "do": "look",
+     "at": "w2",
+     "turn": 25
+    },
+    {
+     "who": "june",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Vex just grinned.",
+   "set": "driveway",
+   "place": {
+    "vex": [
+     -4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "face",
+     "at": "w2",
+     "face": "evil"
+    },
+    {
+     "who": "vex",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hips"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That's when I realized Vex was sinking too.",
+   "set": "driveway",
+   "place": {
+    "vex": [
+     -4,
+     2,
+     20
+    ],
+    "kai": [
+     5,
+     -4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -4,
+      2
+     ]
+    },
+    {
+     "who": "vex",
+     "do": "sink",
+     "at": "w6",
+     "to": 1.0,
+     "slam": true
+    },
+    {
+     "who": "vex",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "vex",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He had a secret of his own.",
+   "set": "driveway",
+   "place": {
+    "vex": [
+     -4,
+     2,
+     20,
+     1.0
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "vex",
+     "do": "sink",
+     "at": "w3",
+     "to": 1.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "SECRET",
+     "over": "vex",
+     "show": "w3",
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I ran to school, grabbed the microphone, and told everyone.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -9,
+     0.5,
+     -90,
+     1.6
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pop",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0.3,
+     "to": [
+      0,
+      1.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w6",
+     "yaw": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w7",
+     "pose": "point",
+     "face": "talk"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.4,
+      0.4,
+      0
+     ],
+     "yaw": 180
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": 60,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "kai",
+      "prop:microphone"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 60
+    }
+   ]
+  },
+  {
+   "text": "\"I sleep with a night light!\"",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream"
+    }
+   ],
+   "signs": [
+    {
+     "text": "I SLEEP WITH A NIGHT LIGHT!",
+     "over": "kai",
+     "show": "w1",
+     "color": "#ffffff"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.4,
+      0.4,
+      0
+     ],
+     "yaw": 180
+    }
+   ],
+   "not_shown": {
+    "sleep": "he is shouting it into the mic; the sign reads I SLEEP WITH A NIGHT LIGHT"
+   }
+  },
+  {
+   "text": "The whole school gasped.",
+   "set": "school_front",
+   "place": {
+    "zoe": [
+     -9,
+     0,
+     0
+    ],
+    "ben": [
+     -4.5,
+     -1,
+     0
+    ],
+    "lily": [
+     0,
+     0,
+     0
+    ],
+    "theo": [
+     4.5,
+     -1,
+     0
+    ],
+    "jax": [
+     9,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "theo",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    4,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "lily",
+      "theo"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And I floated.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "fly",
+     "at": "w1",
+     "h": 5
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Right off the stage, over the street, all the way home.",
+   "set": "driveway",
+   "place": {
+    "kai": [
+     -7,
+     6,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      6,
+      4
+     ]
+    }
+   ],
+   "flying": {
+    "kai": 6
+   },
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "I grabbed Mom's hands and pulled.",
+   "set": "driveway",
+   "place": {
+    "june": [
+     3,
+     0,
+     -10,
+     3.5
+    ],
+    "kai": [
+     6.3,
+     0.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "land",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "help_up",
+     "at": "w2",
+     "target": "june"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w2",
+     "face": "pain"
+    }
+   ],
+   "flying": {
+    "kai": 4
+   },
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "hands": "help_up: Kai grabs her hands and pulls"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "june",
+     "size": "medium",
+     "height": "chest",
+     "az": 60
+    }
+   ]
+  },
+  {
+   "text": "She cried, \"I ate your Halloween candy!\"",
+   "set": "driveway",
+   "place": {
+    "june": [
+     3,
+     0,
+     -10,
+     3.5
+    ],
+    "kai": [
+     6.5,
+     -1.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "june",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie",
+     "until": "w4"
+    },
+    {
+     "who": "june",
+     "do": "face",
+     "at": "w2",
+     "face": "sob"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "I ATE YOUR HALLOWEEN CANDY!",
+     "over": "june",
+     "show": "w2",
+     "color": "#f97316",
+     "z": 3.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "june",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "and popped up like a cork.",
+   "set": "driveway",
+   "place": {
+    "june": [
+     3,
+     0,
+     -10,
+     3.5
+    ],
+    "kai": [
+     6.5,
+     -1.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "june",
+     "do": "pop",
+     "at": "w1"
+    },
+    {
+     "who": "june",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "hug",
+     "at": "w4",
+     "to": "june"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "june",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "june",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 60
+    }
+   ]
+  },
+  {
+   "text": "Vex was down to his chin.",
+   "set": "driveway",
+   "place": {
+    "vex": [
+     -4,
+     2,
+     20,
+     3.4
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "sink",
+     "at": "w3",
+     "to": 4.1,
+     "slam": true
+    },
+    {
+     "who": "vex",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vex",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Fine!\"",
+   "set": "driveway",
+   "place": {
+    "vex": [
+     -4,
+     2,
+     20,
+     4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "he yelled.",
+   "set": "driveway",
+   "place": {
+    "vex": [
+     -4,
+     2,
+     20,
+     4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I can't ride a bike!\"",
+   "set": "driveway",
+   "place": {
+    "vex": [
+     -4,
+     2,
+     20,
+     4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    }
+   ],
+   "props": [
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      1.5,
+      0.5,
+      0
+     ],
+     "yaw": 70
+    }
+   ],
+   "signs": [
+    {
+     "text": "I CAN'T RIDE A BIKE!",
+     "over": "vex",
+     "show": "w1",
+     "color": "#a855f7",
+     "z": 2.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vex",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "prop:bike",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "not_shown": {
+    "ride": "he says he CAN'T ride: the bike stands next to him"
+   }
+  },
+  {
+   "text": "He shot into the sky.",
+   "set": "driveway",
+   "place": {
+    "vex": [
+     -4,
+     2,
+     20,
+     4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "pop",
+     "at": 0
+    },
+    {
+     "who": "vex",
+     "do": "fly",
+     "at": "w2",
+     "h": 7,
+     "dur": 0.5
+    },
+    {
+     "who": "vex",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vex",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Now Hana stands on his shoes.",
+   "set": "school_front",
+   "place": {
+    "vex": [
+     -0.5,
+     0.6,
+     0
+    ],
+    "hana": [
+     0.7,
+     2.0,
+     0
+    ],
+    "kai": [
+     5,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "vex",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "hana",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "contacts": [
+    [
+     "vex",
+     "hana",
+     0,
+     "end"
+    ]
+   ],
+   "flying": {
+    "vex": 1.2
+   },
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "vex",
+      "hana"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ]
+}
