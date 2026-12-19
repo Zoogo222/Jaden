@@ -1,0 +1,1653 @@
+{
+ "cast": {
+  "theo": "theo",
+  "jax": "jax",
+  "mia": "mia",
+  "dad": "mayor",
+  "kai": "kai",
+  "zoe": "zoe",
+  "ben": "ben",
+  "lily": "lily",
+  "gary": "gary",
+  "kid": "remy"
+ },
+ "beats": [
+  {
+   "text": "In this town, on your twelfth birthday, you summon one thing forever.",
+   "set": "maze_gate",
+   "place": {
+    "jax": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "jump",
+     "height": 2.5,
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "wave",
+     "at": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      -3.5,
+      3.5,
+      0.3
+     ],
+     "yaw": 30,
+     "path": [
+      [
+       0.0,
+       -3.5,
+       3.5,
+       30,
+       16
+      ],
+      [
+       0.55,
+       -3.5,
+       3.5,
+       30,
+       0.3
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      3.2,
+      4.2,
+      0.3
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.15,
+       3.2,
+       4.2,
+       0,
+       16
+      ],
+      [
+       0.7,
+       3.2,
+       4.2,
+       0,
+       0.3
+      ]
+     ]
+    },
+    {
+     "prop": "console",
+     "name": "console",
+     "pos": [
+      -2.2,
+      0.0,
+      0.3
+     ],
+     "yaw": -20,
+     "path": [
+      [
+       0.35,
+       -2.2,
+       0.0,
+       -20,
+       16
+      ],
+      [
+       0.95,
+       -2.2,
+       0.0,
+       -20,
+       0.3
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza2",
+     "pos": [
+      2.4,
+      0.6,
+      0.3
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.6,
+       2.4,
+       0.6,
+       0,
+       16
+      ],
+      [
+       1.2,
+       2.4,
+       0.6,
+       0,
+       0.3
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.8
+    ],
+    [
+     "sparkle",
+     "w9",
+     0.6
+    ]
+   ],
+   "life": [
+    3,
+    2
+   ]
+  },
+  {
+   "text": "Jax's dad is rich, so Jax summoned a thousand times.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     2,
+     1,
+     0
+    ],
+    "dad": [
+     -4,
+     0,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "point",
+     "xy": [
+      1.5,
+      1
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      3.5,
+      3,
+      0.3
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       "w6",
+       3.5,
+       3,
+       0,
+       16
+      ],
+      [
+       "w6+0.5",
+       3.5,
+       3,
+       0,
+       0.3
+      ]
+     ]
+    },
+    {
+     "prop": "skateboard",
+     "name": "board",
+     "pos": [
+      -0.5,
+      3.5,
+      0.3
+     ],
+     "yaw": 60,
+     "path": [
+      [
+       "w7",
+       -0.5,
+       3.5,
+       60,
+       16
+      ],
+      [
+       "w7+0.5",
+       -0.5,
+       3.5,
+       60,
+       0.3
+      ]
+     ]
+    },
+    {
+     "prop": "console",
+     "name": "console",
+     "pos": [
+      4.5,
+      0.5,
+      0.3
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       "w8",
+       4.5,
+       0.5,
+       0,
+       16
+      ],
+      [
+       "w8+0.5",
+       4.5,
+       0.5,
+       0,
+       0.3
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza2",
+     "pos": [
+      -4.5,
+      2.5,
+      0.3
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       "w9",
+       -4.5,
+       2.5,
+       0,
+       16
+      ],
+      [
+       "w9+0.5",
+       -4.5,
+       2.5,
+       0,
+       0.3
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Controllers.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     0,
+     1,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Pizza.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     0,
+     1,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "A skateboard.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     -2.5,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      6,
+      2,
+      0.2
+     ],
+     "yaw": 90,
+     "path": [
+      [
+       0,
+       6,
+       2,
+       90,
+       0.2
+      ],
+      [
+       "w1+0.3",
+       0,
+       2,
+       90,
+       0.2
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "prop:skateboard"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I summoned once.",
+   "set": "maze_gate",
+   "place": {
+    "theo": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.5
+    ],
+    [
+     "sparkle",
+     "w2",
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I got a toothbrush.",
+   "set": "maze_gate",
+   "place": {
+    "theo": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "toothbrush",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "blank",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "The whole school laughed at me.",
+   "set": "school_front",
+   "place": {
+    "theo": [
+     0,
+     0,
+     0
+    ],
+    "zoe": [
+     -8.5,
+     1.5,
+     45
+    ],
+    "kai": [
+     -3.6,
+     1.5,
+     30
+    ],
+    "ben": [
+     3.6,
+     1.5,
+     -30
+    ],
+    "lily": [
+     8.5,
+     1.5,
+     -45
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "toothbrush",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "cry",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "point",
+     "xy": [
+      0,
+      2
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "point",
+     "xy": [
+      0,
+      2
+     ],
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Even Mia.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     0,
+     1,
+     0
+    ],
+    "theo": [
+     -4,
+     3,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      -4,
+      3
+     ],
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But nobody remembers the oldest rule in town.",
+   "set": "maze_gate",
+   "place": {
+    "gary": [
+     -2,
+     1,
+     25
+    ],
+    "theo": [
+     3,
+     2,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "point",
+     "xy": [
+      0,
+      -15
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "worried",
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w5"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The Gatekeeper hasn't brushed his teeth in three hundred years.",
+   "set": "maze_gate",
+   "place": {
+    "kid": [
+     4,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "gk",
+     "style": "gatekeeper:reach",
+     "scale": 3.2,
+     "at": [
+      0,
+      -14,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "brushed": "he has NOT brushed them: the joke is that nobody has",
+    "teeth": "his giant mouth is the teeth"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "kid",
+     "size": "medium",
+     "height": "ground",
+     "az": 20
+    }
+   ],
+   "look": "night"
+  },
+  {
+   "text": "And when his tooth hurts, he leaves the maze.",
+   "set": "maze_gate",
+   "place": {
+    "kid": [
+     1,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "run",
+     "to": [
+      1,
+      12
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "scream",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "gk",
+     "style": "gatekeeper",
+     "scale": 3.2,
+     "at": [
+      0,
+      -30,
+      0
+     ],
+     "walk": [
+      [
+       "w0",
+       0,
+       -14
+      ]
+     ],
+     "speed": 6.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.6
+    ],
+    [
+     "thud",
+     "w6",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "look": "night"
+  },
+  {
+   "text": "On Friday, his tooth hurt.",
+   "set": "maze_gate",
+   "place": {
+    "mia": [
+     -5,
+     5,
+     0
+    ],
+    "ben": [
+     5,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "scream",
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "gk",
+     "style": "gatekeeper:reach:red",
+     "scale": 3.2,
+     "at": [
+      0,
+      -26,
+      0
+     ],
+     "walk": [
+      [
+       "w0",
+       0,
+       -12
+      ]
+     ],
+     "speed": 6.0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.7
+    ],
+    [
+     "thud",
+     "w3",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -16
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Everybody ran.",
+   "set": "maze_gate",
+   "place": {
+    "mia": [
+     -3,
+     0,
+     -90
+    ],
+    "ben": [
+     3,
+     1,
+     90
+    ],
+    "kai": [
+     0,
+     3,
+     0
+    ],
+    "zoe": [
+     -6,
+     4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      -20,
+      6
+     ],
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "run",
+     "to": [
+      20,
+      8
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      1,
+      16
+     ],
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "to": [
+      -18,
+      12
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "gk",
+     "style": "gatekeeper:wide:red",
+     "scale": 3.2,
+     "at": [
+      0,
+      -12,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Jax threw his pizza.",
+   "set": "maze_gate",
+   "place": {
+    "jax": [
+     7,
+     2,
+     153
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "gk",
+     "style": "gatekeeper:reach:red",
+     "scale": 3.2,
+     "at": [
+      0,
+      -13,
+      0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      6.5,
+      1.5,
+      2
+     ],
+     "path": [
+      [
+       "w2",
+       6.5,
+       1.5,
+       0,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.45",
+       3.5,
+       -4.25,
+       180,
+       9,
+       90
+      ],
+      [
+       "w3+0.4",
+       0.5,
+       -10,
+       360,
+       14,
+       180
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3+0.4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    },
+    {
+     "at": "w2+0.2",
+     "on": {
+      "x": 2,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 25
+    }
+   ]
+  },
+  {
+   "text": "His skateboard.",
+   "set": "maze_gate",
+   "place": {
+    "jax": [
+     7,
+     2,
+     153
+    ]
+   },
+   "do": [],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "gk",
+     "style": "gatekeeper:reach:red",
+     "scale": 3.2,
+     "at": [
+      0,
+      -13,
+      0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      6.5,
+      1.5,
+      2
+     ],
+     "path": [
+      [
+       "w1",
+       6.5,
+       1.5,
+       0,
+       2.5,
+       0
+      ],
+      [
+       "w1+0.25",
+       3.0,
+       -4.25,
+       180,
+       6,
+       90
+      ],
+      [
+       "w1+0.5",
+       -0.5,
+       -10,
+       360,
+       12,
+       180
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1+0.3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "prop:skateboard"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 35
+    }
+   ]
+  },
+  {
+   "text": "His controllers.",
+   "set": "maze_gate",
+   "place": {
+    "jax": [
+     7,
+     2,
+     153
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "controller",
+     "at": 0,
+     "until": "w1"
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "gk",
+     "style": "gatekeeper:reach:red",
+     "scale": 3.2,
+     "at": [
+      0,
+      -13,
+      0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "controller",
+     "name": "controllers",
+     "pos": [
+      6.5,
+      1.5,
+      2
+     ],
+     "path": [
+      [
+       "w1",
+       6.5,
+       1.5,
+       0,
+       2.5,
+       0
+      ],
+      [
+       "w1+0.25",
+       3.25,
+       -4.25,
+       180,
+       9,
+       90
+      ],
+      [
+       "w1+0.5",
+       0,
+       -10,
+       360,
+       15,
+       180
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1+0.5",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    },
+    {
+     "at": "w1+0.15",
+     "on": {
+      "x": 2,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 25
+    }
+   ]
+  },
+  {
+   "text": "Nothing worked.",
+   "set": "maze_gate",
+   "place": {
+    "jax": [
+     5,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "fall_back",
+     "at": "w1"
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "gk",
+     "style": "gatekeeper:reach:red",
+     "scale": 3.2,
+     "at": [
+      0,
+      -13,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I walked up with my toothbrush.",
+   "set": "maze_gate",
+   "place": {
+    "theo": [
+     5,
+     8,
+     -150
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "toothbrush",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "walk",
+     "to": [
+      1,
+      -4
+     ],
+     "at": 0
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "gk",
+     "style": "gatekeeper",
+     "scale": 3.2,
+     "at": [
+      0,
+      -13,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "He leaned down, and I brushed.",
+   "set": "maze_gate",
+   "place": {
+    "theo": [
+     1,
+     -5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "toothbrush",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "loop",
+     "kind": "scrub",
+     "at": "w4"
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "gk",
+     "style": "gatekeeper",
+     "scale": 3.2,
+     "at": [
+      0,
+      -13,
+      0
+     ],
+     "pecks": [
+      "w1"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4+0.3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 35
+    },
+    {
+     "at": "w4",
+     "on": "theo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now Jax wants to trade a thousand summons for one toothbrush.",
+   "set": "maze_gate",
+   "place": {
+    "theo": [
+     -2,
+     2,
+     20
+    ],
+    "jax": [
+     2.5,
+     2,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "toothbrush",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "nod",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ]
+}

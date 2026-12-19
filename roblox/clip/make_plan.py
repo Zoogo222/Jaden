@@ -1,0 +1,108 @@
+import json, sys
+GK = lambda **k: dict(dict(id="gk", style="gatekeeper", scale=3.2), **k)
+drop = lambda prop, name, x, y, t0, t1, z=16, yaw=0, zf=0.3: dict(prop=prop, name=name, pos=[x, y, zf], yaw=yaw,
+        path=[[t0, x, y, yaw, z], [t1, x, y, yaw, zf]])
+fly = lambda prop, name, a, b, t0, tm, t1, zpeak=9: dict(prop=prop, name=name, pos=a + [2], path=[
+        [t0, a[0], a[1], 0, 2.5, 0], [tm, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2, 180, zpeak, 90],
+        [t1, b[0], b[1], 360, b[2], 180]])
+beats = [
+ dict(set="maze_gate", place={"jax": [0, 2, 0]}, props=[
+        drop("skateboard", "skateboard", -3.5, 3.5, 0.0, 0.55, yaw=30), drop("pizza_box", "pizza", 3.2, 4.2, 0.15, 0.7),
+        drop("console", "console", -2.2, 0.0, 0.35, 0.95, yaw=-20), drop("pizza_box", "pizza2", 2.4, 0.6, 0.6, 1.2)],
+      do=[{"who": "jax", "do": "jump", "height": 2.5, "at": 0}, {"who": "jax", "do": "face", "face": "joy", "at": 0},
+          {"who": "jax", "do": "wave", "at": "w8"}],
+      sfx=[["sparkle", 0, 0.8], ["sparkle", "w9", 0.6]], life=[3, 2]),
+ dict(set="driveway", place={"jax": [2, 1, 0], "dad": [-4, 0, 25]}, props=[
+        drop("pizza_box", "pizza", 3.5, 3, "w6", "w6+0.5"), drop("skateboard", "board", -0.5, 3.5, "w7", "w7+0.5", yaw=60),
+        drop("console", "console", 4.5, 0.5, "w8", "w8+0.5"), drop("pizza_box", "pizza2", -4.5, 2.5, "w9", "w9+0.5")],
+      do=[{"who": "dad", "do": "face", "face": "smug", "at": 0}, {"who": "dad", "do": "point", "xy": [1.5, 1], "at": "w2"},
+          {"who": "jax", "do": "face", "face": "joy", "at": "w5"}],
+      sfx=[["sparkle", "w6", 0.6], ["sparkle", "w8", 0.6]], life=[0, 0],
+      shots=[{"at": 0, "on": "dad", "size": "medium", "height": "chest", "az": 0}, {"at": "w5", "on": "jax", "size": "medium", "height": "chest", "az": 0}]),
+ dict(set="driveway", place={"jax": [0, 1, 10]},
+      do=[{"who": "jax", "do": "hold", "item": "controller", "at": 0}, {"who": "jax", "do": "face", "face": "grin", "at": 0}],
+      sfx=[["ding", 0, 0.5]], life=[0, 0], shots=[{"at": 0, "on": "jax", "size": "medium", "height": "chest", "az": 20}]),
+ dict(set="driveway", place={"jax": [0, 1, -15]},
+      do=[{"who": "jax", "do": "eat", "item": "pizza_slice", "at": 0}],
+      sfx=[["ding", 0, 0.5]], life=[0, 0], shots=[{"at": 0, "on": "jax", "size": "medium", "height": "chest", "az": -25}]),
+ dict(set="driveway", place={"jax": [-2.5, 1, 0]}, props=[
+        dict(prop="skateboard", name="skateboard", pos=[6, 2, 0.2], yaw=90, path=[[0, 6, 2, 90, 0.2], ["w1+0.3", 0, 2, 90, 0.2]])],
+      do=[{"who": "jax", "do": "face", "face": "shock", "at": "w1"}],
+      sfx=[["boing", "w1", 0.5]], life=[0, 0],
+      shots=[{"at": 0, "on": ["jax", "prop:skateboard"], "size": "medium", "height": "ground", "az": 0}]),
+ dict(set="maze_gate", place={"theo": [0, 2, 0]},
+      do=[{"who": "theo", "do": "face", "face": "happy", "at": 0}, {"who": "theo", "do": "pose", "pose": "both_arms_up", "at": "w1"}],
+      sfx=[["rise", 0, 0.5], ["sparkle", "w2", 0.7]], life=[2, 1]),
+ dict(set="maze_gate", place={"theo": [0, 2, 0]},
+      do=[{"who": "theo", "do": "hold", "item": "toothbrush", "at": 0}, {"who": "theo", "do": "face", "face": "blank", "at": "w2"}],
+      sfx=[["thud", "w3", 0.4]], life=[0, 0], shots=[{"at": 0, "on": "theo", "size": "medium", "height": "chest", "az": 15}]),
+ dict(set="school_front", place={"theo": [0, 0, 0], "zoe": [-8.5, 1.5, 45], "kai": [-3.6, 1.5, 30], "ben": [3.6, 1.5, -30], "lily": [8.5, 1.5, -45]},
+      do=[{"who": "theo", "do": "hold", "item": "toothbrush", "at": 0, "arm": "down"}, {"who": "theo", "do": "face", "face": "cry", "at": "w3"}]
+         + [{"who": w, "do": "face", "face": "joy", "at": "w2"} for w in ("zoe", "ben", "kai", "lily")]
+         + [{"who": w, "do": "point", "xy": [0, 2], "at": "w3"} for w in ("zoe", "ben")], life=[2, 1]),
+ dict(set="school_front", place={"mia": [0, 1, 0], "theo": [-4, 3, 60]},
+      do=[{"who": "mia", "do": "face", "face": "joy", "at": 0}, {"who": "mia", "do": "point", "xy": [-4, 3], "at": 0}],
+      life=[1, 1], shots=[{"at": 0, "on": "mia", "size": "close", "height": "chest", "az": 0}]),
+ dict(set="maze_gate", look="dusk", place={"gary": [-2, 1, 25], "theo": [3, 2, -30]},
+      do=[{"who": "gary", "do": "point", "xy": [0, -15], "at": "w3"}, {"who": "theo", "do": "face", "face": "worried", "at": "w4"},
+          {"who": "theo", "do": "turn", "yaw": 0, "at": "w5"}], life=[0, 1],
+      shots=[{"at": 0, "on": "gary", "size": "medium", "height": "chest", "az": 0}, {"at": "w5", "on": "theo", "size": "medium", "height": "chest", "az": 0}]),
+ dict(set="maze_gate", look="night", turkeys=[GK(at=[0, -14, 0], style="gatekeeper:reach")],
+      do=[{"who": "kid", "do": "face", "face": "terror", "at": "w2"}], place={"kid": [4, 4, 0]}, life=[0, 0],
+      not_shown={"brushed": "he has NOT brushed them: the joke is that nobody has", "teeth": "his giant mouth is the teeth"},
+      shots=[{"at": 0, "on": "kid", "size": "wide", "height": "ground", "az": 0}, {"at": "w6", "on": "kid", "size": "medium", "height": "ground", "az": 20}]),
+ dict(set="maze_gate", look="night", turkeys=[GK(at=[0, -30, 0], walk=[["w0", 0, -14]], speed=6.0)], place={"kid": [1, -2, 0]}, life=[0, 0],
+      do=[{"who": "kid", "do": "run", "to": [1, 12], "at": "w3"}, {"who": "kid", "do": "face", "face": "scream", "at": "w3"}],
+      sfx=[["thud", "w2", 0.6], ["thud", "w6", 0.6]],
+      shots=[{"at": 0, "on": "kid", "size": "wide", "height": "ground", "az": 0, "follow": True}]),
+ dict(set="maze_gate", look="dusk", turkeys=[GK(at=[0, -26, 0], walk=[["w0", 0, -12]], speed=6.0, style="gatekeeper:reach:red")],
+      place={"mia": [-5, 5, 0], "ben": [5, 6, 0]},
+      do=[{"who": "mia", "do": "face", "face": "scream", "at": "w3"}, {"who": "ben", "do": "shock", "at": "w3"}],
+      sfx=[["thud", "w1", 0.7], ["thud", "w3", 0.7]], life=[0, 0],
+      shots=[{"at": 0, "on": {"x": 0, "y": -16}, "size": "wide", "height": "ground", "az": 0}, {"at": "w3", "on": "mia", "size": "medium", "height": "chest", "az": 0}]),
+ dict(set="maze_gate", look="dusk", turkeys=[GK(at=[0, -12, 0], style="gatekeeper:wide:red")],
+      place={"mia": [-3, 0, -90], "ben": [3, 1, 90], "kai": [0, 3, 0], "zoe": [-6, 4, -90]},
+      do=[{"who": "mia", "do": "run", "to": [-20, 6], "at": 0}, {"who": "ben", "do": "run", "to": [20, 8], "at": 0},
+          {"who": "kai", "do": "run", "to": [1, 16], "at": 0}, {"who": "zoe", "do": "run", "to": [-18, 12], "at": 0}]
+         + [{"who": w, "do": "face", "face": "scream", "at": 0} for w in ("mia", "ben", "kai", "zoe")], life=[0, 0],
+      shots=[{"at": 0, "on": "kai", "size": "wide", "height": "chest", "az": 0, "follow": True}]),
+ dict(set="maze_gate", look="dusk", turkeys=[GK(at=[0, -13, 0], style="gatekeeper:reach:red")], place={"jax": [7, 2, 153]},
+      props=[fly("pizza_box", "pizza", [6.5, 1.5], [0.5, -10, 14], "w2", "w2+0.45", "w3+0.4")],
+      do=[{"who": "jax", "do": "face", "face": "furious", "at": 0}],
+      sfx=[["boing", "w3+0.4", 0.5]], life=[0, 0],
+      shots=[{"at": 0, "on": "jax", "size": "medium", "height": "chest", "az": 30}, {"at": "w2+0.2", "on": {"x": 2, "y": -6}, "size": "wide", "height": "chest", "az": 25}]),
+ dict(set="maze_gate", look="dusk", turkeys=[GK(at=[0, -13, 0], style="gatekeeper:reach:red")], place={"jax": [7, 2, 153]},
+      props=[fly("skateboard", "skateboard", [6.5, 1.5], [-0.5, -10, 12], "w1", "w1+0.25", "w1+0.5", zpeak=6)],
+      sfx=[["boing", "w1+0.3", 0.5]], life=[0, 0],
+      shots=[{"at": 0, "on": ["jax", "prop:skateboard"], "size": "medium", "height": "chest", "az": 35}]),
+ dict(set="maze_gate", look="dusk", turkeys=[GK(at=[0, -13, 0], style="gatekeeper:reach:red")], place={"jax": [7, 2, 153]},
+      do=[{"who": "jax", "do": "hold", "item": "controller", "at": 0, "until": "w1"}],
+      props=[fly("controller", "controllers", [6.5, 1.5], [0, -10, 15], "w1", "w1+0.25", "w1+0.5")],
+      sfx=[["boing", "w1+0.5", 0.5]], life=[0, 0],
+      shots=[{"at": 0, "on": "jax", "size": "medium", "height": "chest", "az": 30}, {"at": "w1+0.15", "on": {"x": 2, "y": -6}, "size": "wide", "height": "chest", "az": 25}]),
+ dict(set="maze_gate", look="dusk", turkeys=[GK(at=[0, -13, 0], style="gatekeeper:reach:red")], place={"jax": [5, 3, 0]},
+      do=[{"who": "jax", "do": "face", "face": "terror", "at": 0}, {"who": "jax", "do": "fall_back", "at": "w1"}], life=[0, 0],
+      shots=[{"at": 0, "on": "jax", "size": "medium", "height": "chest", "az": 0}]),
+ dict(set="maze_gate", look="dusk", turkeys=[GK(at=[0, -13, 0])], place={"theo": [5, 8, -150]},
+      do=[{"who": "theo", "do": "hold", "item": "toothbrush", "at": 0}, {"who": "theo", "do": "face", "face": "sus", "at": 0},
+          {"who": "theo", "do": "walk", "to": [1, -4], "at": 0}], life=[0, 0],
+      shots=[{"at": 0, "on": "theo", "size": "medium", "height": "chest", "az": 0, "follow": True}]),
+ dict(set="maze_gate", look="dusk", turkeys=[GK(at=[0, -13, 0], pecks=["w1"])], place={"theo": [1, -5, 25]},
+      do=[{"who": "theo", "do": "hold", "item": "toothbrush", "at": 0}, {"who": "theo", "do": "face", "face": "happy", "at": "w4"},
+          {"who": "theo", "do": "loop", "kind": "scrub", "at": "w4"}],
+      sfx=[["sparkle", "w4+0.3", 0.6]], life=[0, 0],
+      shots=[{"at": 0, "on": {"x": 0, "y": -9}, "size": "wide", "height": "chest", "az": 35}, {"at": "w4", "on": "theo", "size": "wide", "height": "ground", "az": 0}]),
+ dict(set="maze_gate", place={"theo": [-2, 2, 20], "jax": [2.5, 2, -40]},
+      do=[{"who": "theo", "do": "hold", "item": "toothbrush", "at": 0}, {"who": "theo", "do": "face", "face": "smug", "at": "w2"},
+          {"who": "jax", "do": "hold", "item": "controller", "at": 0}, {"who": "jax", "do": "face", "face": "worried", "at": 0},
+          {"who": "jax", "do": "nod", "at": "w5"}], life=[2, 2],
+      shots=[{"at": 0, "on": "theo", "size": "medium", "height": "chest", "az": 0}, {"at": "w5", "on": "jax", "size": "close", "height": "chest", "az": 0}]),
+]
+p = json.load(open("plan.json"))
+assert len(p["beats"]) == len(beats)
+for b, nb in zip(p["beats"], beats):
+    b.update(nb)
+p["cast"] = {"theo": "theo", "jax": "jax", "mia": "mia", "dad": "mayor", "kai": "kai", "zoe": "zoe", "ben": "ben",
+             "lily": "lily", "gary": "gary", "kid": "remy"}
+json.dump(p, open("plan.json", "w"), indent=1)
+print("ok")
